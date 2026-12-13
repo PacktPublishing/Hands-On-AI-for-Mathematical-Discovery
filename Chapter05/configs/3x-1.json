@@ -1,0 +1,13 @@
+{
+  "q": 3,
+  "c": -1,
+  "cycles": [1, 5, 17],
+  "start": 1,
+  "end": 100000000,
+  "max_steps": 1000000,
+  "limit_bits": 120,
+  "target": "serial",
+  "shard": 16777216,
+  "table": 1048576,
+  "k": 16
+}
