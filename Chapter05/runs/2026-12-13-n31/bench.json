@@ -1,0 +1,133 @@
+{
+ "environment": {
+  "python": "3.12.16",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "cpu": "AMD EPYC 9554 64-Core Processor",
+  "cpus": 128,
+  "gpu": [
+   "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 580.178.04",
+   "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 580.178.04",
+   "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 580.178.04",
+   "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 580.178.04"
+  ],
+  "packages": {
+   "numpy": "2.4.6",
+   "numba": "0.68.1",
+   "numba-cuda": "0.30.4"
+  },
+  "slurm_job": "177542"
+ },
+ "agree": true,
+ "variants": [
+  {
+   "variant": "reference",
+   "check": [
+    14928,
+    23557,
+    27051
+   ],
+   "starts": 262144,
+   "seconds": 3.2398594139376655,
+   "rate": 80912.1528151109,
+   "setup_seconds": 0.0
+  },
+  {
+   "variant": "python",
+   "check": [
+    14928,
+    23557,
+    27051
+   ],
+   "starts": 1048576,
+   "seconds": 2.058631893945858,
+   "rate": 509355.75373320124,
+   "setup_seconds": 0.855822806013748
+  },
+  {
+   "variant": "serial",
+   "check": [
+    14928,
+    23557,
+    27051
+   ],
+   "starts": 268435456,
+   "seconds": 3.2052687110845,
+   "rate": 83748190.93066774,
+   "setup_seconds": 0.2591103450395167
+  },
+  {
+   "variant": "parallel",
+   "check": [
+    14928,
+    23557,
+    27051
+   ],
+   "starts": 4294967296,
+   "seconds": 3.577854787930846,
+   "rate": 1200430858.873363,
+   "setup_seconds": 3.048166226944886
+  },
+  {
+   "variant": "gpu",
+   "check": [
+    14928,
+    23557,
+    27051
+   ],
+   "starts": 68719476736,
+   "seconds": 2.1346040240023285,
+   "rate": 32193079354.901955,
+   "setup_seconds": 1.1715542799793184
+  }
+ ],
+ "k_sweep": [
+  {
+   "k": 1,
+   "table_bytes": 32,
+   "jumps": 50.343396723270416,
+   "ns_per_start": 136.92225807326875
+  },
+  {
+   "k": 2,
+   "table_bytes": 64,
+   "jumps": 25.871488213539124,
+   "ns_per_start": 70.8942948027258
+  },
+  {
+   "k": 4,
+   "table_bytes": 256,
+   "jumps": 13.48815804719925,
+   "ns_per_start": 33.659665645002775
+  },
+  {
+   "k": 8,
+   "table_bytes": 4096,
+   "jumps": 7.166723430156708,
+   "ns_per_start": 17.537516237842166
+  },
+  {
+   "k": 12,
+   "table_bytes": 65536,
+   "jumps": 5.0145628452301025,
+   "ns_per_start": 13.127471269747115
+  },
+  {
+   "k": 16,
+   "table_bytes": 1048576,
+   "jumps": 3.9192238450050354,
+   "ns_per_start": 11.860132695384884
+  },
+  {
+   "k": 20,
+   "table_bytes": 16777216,
+   "jumps": 3.247691333293915,
+   "ns_per_start": 12.310410323068677
+  },
+  {
+   "k": 24,
+   "table_bytes": 268435456,
+   "jumps": 2.8183013200759888,
+   "ns_per_start": 38.7233608928339
+  }
+ ]
+}

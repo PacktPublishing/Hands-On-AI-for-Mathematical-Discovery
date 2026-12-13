@@ -1,0 +1,7 @@
+key fd8044b000bb: 65 shards computed, 0 reused
+result 13c7e095e302, 994 starts redone exactly, saved in runs/2026-12-13-n31/gpu
+          1   3270085556 0.327009
+          5   3249847832 0.324985
+         17   3480066611 0.348007
+    escaped            0 0.000000
+  unlabeled            0 0.000000

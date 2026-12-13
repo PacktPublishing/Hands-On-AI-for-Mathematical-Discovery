@@ -1,0 +1,7 @@
+key 6afe7791b958: 400 shards computed, 0 reused
+result d378850f62da, 110244 starts redone exactly, saved in runs/2026-12-13-n31/gpu
+          1  32711010032 0.327110
+          5  32487021345 0.324870
+         17  34801968622 0.348020
+    escaped            0 0.000000
+  unlabeled            0 0.000000
