@@ -1,0 +1,9 @@
+Z3, 3 colors, 1..13: 1001221221001  valid: True
+Z3, 3 colors, 1..14: no coloring
+SAT, 4 colors, 1..44: 01031321022230321103133130112210232012313010
+  valid: True
+SAT, 4 colors, 1..45, no color fixed: unsatisfiable, 100.6 s
+SAT, 4 colors, 1..45, color of 1 fixed: unsatisfiable, 17.3 s
+SAT, 4 colors, 1..45, colors of 1 and 2 fixed: unsatisfiable, 5.4 s
+proof: 484,605 lines
+drat-trim: s VERIFIED, 4.4 s

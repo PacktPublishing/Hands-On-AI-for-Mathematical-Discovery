@@ -1,0 +1,2 @@
+n = 24, walk only     :    32 ns per tree
+n = 24, walk and bound:   171 ns per tree

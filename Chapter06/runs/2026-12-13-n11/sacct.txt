@@ -1,0 +1,5 @@
+$ sacct -j 177783 --format=JobID,State,Elapsed,NodeList,MaxRSS
+JobID             State    Elapsed        NodeList     MaxRSS
+------------ ---------- ---------- --------------- ----------
+177783        COMPLETED   00:22:11             n11
+177783.batch  COMPLETED   00:22:11             n11   1262612K

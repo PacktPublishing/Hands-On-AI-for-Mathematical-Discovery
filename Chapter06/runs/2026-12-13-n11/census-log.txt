@@ -1,0 +1,42 @@
+n = 17, key 764aa65be4f3: 0 shards computed, 17 reused
+48,629 trees; counterexamples: 0; equality cases: 1
+result dd992b5e2377
+n = 18, key d07a7cc4ac43: 0 shards computed, 18 reused
+123,867 trees; counterexamples: 1; equality cases: 0
+result 70326145ddab
+n = 19, key cd34f5900b77: 0 shards computed, 20 reused
+317,955 trees; counterexamples: 2; equality cases: 0
+result f63be98002a5
+n = 20, key d4123bc48c5f: 0 shards computed, 21 reused
+823,065 trees; counterexamples: 1; equality cases: 0
+result 319cf6158926
+n = 21, key 9ae65bf9a7a7: 0 shards computed, 23 reused
+2,144,505 trees; counterexamples: 2; equality cases: 0
+result ffe768af88c8
+n = 22, key 971edf295296: 0 shards computed, 24 reused
+5,623,756 trees; counterexamples: 2; equality cases: 0
+result 2f1ca26cd917
+n = 23, key 7f54163d23d9: 0 shards computed, 25 reused
+14,828,074 trees; counterexamples: 3; equality cases: 0
+result b868db0b2f44
+n = 24, key a23d5aabf777: 0 shards computed, 27 reused
+39,299,897 trees; counterexamples: 3; equality cases: 0
+result 7d5b230ae9c6
+n = 25, key ac3b0d0ed4f1: 0 shards computed, 28 reused
+104,636,890 trees; counterexamples: 4; equality cases: 0
+result 61cf3064d857
+n = 26, key 8c06e82006e6: 0 shards computed, 30 reused
+279,793,450 trees; counterexamples: 3; equality cases: 1
+result 1fc1d00581fa
+n = 27, key 7a1a82e6ff75: 0 shards computed, 33 reused
+751,065,460 trees; counterexamples: 5; equality cases: 0
+result 6d3ccf246ca0
+n = 28, key fa04984b81fa: 0 shards computed, 43 reused
+2,023,443,032 trees; counterexamples: 6; equality cases: 0
+result 74344a34f497
+n = 29, key f2e3e3dd289d: 0 shards computed, 68 reused
+5,469,566,585 trees; counterexamples: 9; equality cases: 0
+result ed9449eb114d
+n = 30, key 936041198e21: 0 shards computed, 138 reused
+14,830,871,802 trees; counterexamples: 12; equality cases: 0
+result aa0df9d7e606
