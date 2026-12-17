@@ -1,0 +1,11 @@
+  40  proposed
+  18  holds on all trees, 17 <= n <= 20
+  19  false on the data it was given
+   2  outside the grammar
+   1  fails at n = 20
+  33  distinct readable bounds; the sharpest:
+n - 2*mu + 1                       pairs touched 19  false on the data it was given
+2*(n-1)/(mu+1)                     pairs touched 19  false on the data it was given
+2*(n - mu)/(mu + 1)                pairs touched 16  false on the data it was given
+(n - 2*mu) + sqrt(mu)              pairs touched 14  false on the data it was given
+3*(n - mu)/(mu + 2)                pairs touched 14  false on the data it was given

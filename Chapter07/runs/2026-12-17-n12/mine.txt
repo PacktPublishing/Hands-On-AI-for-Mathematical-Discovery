@@ -1,0 +1,16 @@
+61 accepted bounds in 2.4 s
+mu <= n - alpha                    touch 32,506
+mu >= n - alpha                    touch 32,506
+gamma <= mu                        touch 14,515
+gamma <= 0.5*(leaves + mu) + 1     touch     47
+gamma >= mu - Delta                touch     25
+gamma >= sqrt(mu)                  touch     14
+gamma >= 2*(mu/diam)               touch     14
+gamma >= alpha/Delta               touch     14
+gamma >= 0.5*(alpha - leaves) + 1  touch     14
+gamma >= 0.5*(alpha - Delta) - 1   touch      6
+gamma >= 2*(mu/alpha)              touch      3
+gamma >= alpha - leaves - 1        touch      3
+gamma >= 0.5*(diam - alpha) + 1    touch      2
+gamma >= 2*(mu - diam)             touch      1
+lambda1 >= sqrt(Delta)             touch     14

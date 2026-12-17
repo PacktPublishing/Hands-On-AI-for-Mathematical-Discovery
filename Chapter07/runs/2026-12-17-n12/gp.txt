@@ -1,0 +1,12 @@
+63 pairs (n, mu), 20 runs in 7 s
+runs  best bound                          pairs touched
+   6  lambda1^2 >= (2*mu + n - 3)/mu             27
+   3  lambda1^2 >= (n - 1)/mu                    14
+   3  lambda1^2 >= (-mu + n)/mu                  14
+   2  lambda1^2 >= (mu*n - 1)/mu**2              14
+   2  lambda1^2 >= (mu**2 + mu*n - 2)/mu**2      20
+   1  lambda1^2 >= (mu + n - 2)/mu               14
+   1  lambda1^2 >= (mu*n + mu - 2*n)/(mu*(mu - 2))    17
+   1  lambda1^2 >= (mu**2*n - 1)/mu**3           14
+   1  lambda1^2 >= (mu*n + mu - 2)/mu**2         14
+lambda1^2 >= (2*mu + n - 3)/mu | holds on all trees, 17 <= n <= 20

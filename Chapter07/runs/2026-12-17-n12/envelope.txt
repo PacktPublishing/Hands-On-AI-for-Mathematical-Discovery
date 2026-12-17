@@ -1,0 +1,9 @@
+32,506 trees with 3 to 16 vertices
+n =  4: min 2.732051 at [0, 1, 1, 1]
+n = 10: min 4.000000 at [0, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+formulas that match every n <= 16: ['sqrt(n - 1) + 1']
+formulas that match every n <= 30: []
+longest match: sqrt(n - 1) + 1, first wrong at n = 18
+lambda1 + mu >= sqrt(n - 1) + 1
+  envelope fit | minima over all trees, 3 <= n <= 16 | touch 14
+  fails at n = 18 (census of Chapter 6)

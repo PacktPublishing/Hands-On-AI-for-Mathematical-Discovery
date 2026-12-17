@@ -1,0 +1,18 @@
+5 replies, 27,354 completion tokens
+  40  bounds proposed
+  18  holds on all trees, 17 <= n <= 20
+  19  false on the data in the prompt
+   1  fails at n = 20
+   2  outside the grammar
+   0  equal to (n + 2*mu - 3)/mu
+outside the grammar:
+  (n-1) * (mu == 1 ? 1 : 0)
+  max( n - 2*mu + 1 , sqrt(2*mu) )
+bounds that hold, most pairs touched first:
+  lambda1^2 >= (n-1)/mu                      14
+  lambda1^2 >= 1 + n/(mu+2)                   1
+  lambda1^2 >= (n - mu)/(mu+1) + 1            1
+bounds that are false, most pairs touched first:
+  lambda1^2 >= n - 2*mu + 1                  19
+  lambda1^2 >= 2*(n-1)/(mu+1)                19
+  lambda1^2 >= 2*(n - mu)/(mu + 1)           16

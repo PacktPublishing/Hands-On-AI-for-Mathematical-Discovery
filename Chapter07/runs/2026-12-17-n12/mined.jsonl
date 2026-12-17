@@ -1,0 +1,61 @@
+{"lhs": "leaves", "sense": "<=", "rhs": "n - diam + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 8382, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "leaves", "sense": "<=", "rhs": "alpha", "source": "miner", "data": "all trees, n <= 16", "touch": 2024, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "leaves", "sense": ">=", "rhs": "alpha - mu + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 752, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "leaves", "sense": ">=", "rhs": "Delta", "source": "miner", "data": "all trees, n <= 16", "touch": 626, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "leaves", "sense": ">=", "rhs": "2*(n/diam) - 1", "source": "miner", "data": "all trees, n <= 16", "touch": 14, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "leaves", "sense": ">=", "rhs": "0.5*(n - diam)", "source": "miner", "data": "all trees, n <= 16", "touch": 4, "status": "fails at n = 17 (59 objects)", "witness": [0, 1, 2, 3, 4, 1, 2, 3, 4, 1, 2, 3, 4, 1, 2, 3, 4]}
+{"lhs": "leaves", "sense": ">=", "rhs": "alpha - gamma - 1", "source": "miner", "data": "all trees, n <= 16", "touch": 3, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "leaves", "sense": ">=", "rhs": "2*(mu - diam)", "source": "miner", "data": "all trees, n <= 16", "touch": 1, "status": "fails at n = 18 (7 objects)", "witness": [0, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1]}
+{"lhs": "leaves", "sense": ">=", "rhs": "alpha - diam + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 1, "status": "fails at n = 19 (3 objects)", "witness": [0, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3]}
+{"lhs": "Delta", "sense": "<=", "rhs": "leaves", "source": "miner", "data": "all trees, n <= 16", "touch": 626, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "Delta", "sense": ">=", "rhs": "n/gamma - 1", "source": "miner", "data": "all trees, n <= 16", "touch": 32, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "Delta", "sense": ">=", "rhs": "0.5*(alpha - gamma)", "source": "miner", "data": "all trees, n <= 16", "touch": 29, "status": "fails at n = 17 (1,899 objects)", "witness": [0, 1, 2, 3, 4, 4, 4, 2, 2, 1, 2, 3, 4, 4, 4, 2, 2]}
+{"lhs": "Delta", "sense": ">=", "rhs": "mu - gamma", "source": "miner", "data": "all trees, n <= 16", "touch": 25, "status": "fails at n = 18 (40 objects)", "witness": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 2, 3, 4, 5, 6, 7, 8]}
+{"lhs": "Delta", "sense": ">=", "rhs": "n/alpha", "source": "miner", "data": "all trees, n <= 16", "touch": 7, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "Delta", "sense": ">=", "rhs": "diam/mu", "source": "miner", "data": "all trees, n <= 16", "touch": 7, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "Delta", "sense": ">=", "rhs": "2*(mu/n) + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 7, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "Delta", "sense": ">=", "rhs": "0.5*(n/alpha) + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 7, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "Delta", "sense": ">=", "rhs": "0.5*(diam/mu) + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 7, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "Delta", "sense": ">=", "rhs": "sqrt(leaves)", "source": "miner", "data": "all trees, n <= 16", "touch": 6, "status": "fails at n = 18 (802 objects)", "witness": [0, 1, 2, 3, 4, 5, 5, 4, 3, 2, 1, 2, 3, 4, 4, 3, 2, 1]}
+{"lhs": "Delta", "sense": ">=", "rhs": "gamma/mu + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 4, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "Delta", "sense": ">=", "rhs": "alpha/diam + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 2, "status": "fails at n = 17 (5 objects)", "witness": [0, 1, 2, 2, 2, 1, 2, 2, 2, 1, 2, 2, 2, 1, 2, 2, 2]}
+{"lhs": "Delta", "sense": ">=", "rhs": "0.5*(gamma) - 1", "source": "miner", "data": "all trees, n <= 16", "touch": 2, "status": "fails at n = 18 (712 objects)", "witness": [0, 1, 2, 3, 4, 5, 4, 3, 2, 1, 2, 3, 4, 5, 4, 3, 2, 1]}
+{"lhs": "Delta", "sense": ">=", "rhs": "2*(mu - diam) - 1", "source": "miner", "data": "all trees, n <= 16", "touch": 2, "status": "fails at n = 18 (410 objects)", "witness": [0, 1, 2, 3, 2, 3, 2, 3, 2, 3, 1, 2, 1, 2, 1, 2, 1, 2]}
+{"lhs": "Delta", "sense": ">=", "rhs": "n/diam", "source": "miner", "data": "all trees, n <= 16", "touch": 1, "status": "fails at n = 17 (9 objects)", "witness": [0, 1, 2, 2, 2, 1, 2, 2, 2, 1, 2, 2, 2, 1, 2, 2, 2]}
+{"lhs": "diam", "sense": "<=", "rhs": "n - leaves + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 8382, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "diam", "sense": ">=", "rhs": "alpha/Delta + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 15, "status": "fails at n = 17 (2 objects)", "witness": [0, 1, 2, 2, 2, 1, 2, 2, 2, 1, 2, 2, 2, 1, 2, 2, 2]}
+{"lhs": "diam", "sense": ">=", "rhs": "sqrt(mu) + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 14, "status": "fails at n = 20 (1 objects)", "witness": [0, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1]}
+{"lhs": "diam", "sense": ">=", "rhs": "2*(mu/gamma)", "source": "miner", "data": "all trees, n <= 16", "touch": 14, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "diam", "sense": ">=", "rhs": "2*(n/leaves) - 1", "source": "miner", "data": "all trees, n <= 16", "touch": 14, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "diam", "sense": ">=", "rhs": "0.5*(n - leaves)", "source": "miner", "data": "all trees, n <= 16", "touch": 3, "status": "fails at n = 17 (29 objects)", "witness": [0, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2]}
+{"lhs": "diam", "sense": ">=", "rhs": "0.5*(alpha - Delta)", "source": "miner", "data": "all trees, n <= 16", "touch": 3, "status": "fails at n = 17 (104 objects)", "witness": [0, 1, 2, 2, 2, 1, 2, 2, 2, 1, 2, 2, 2, 1, 2, 2, 2]}
+{"lhs": "diam", "sense": ">=", "rhs": "2*(mu/Delta) + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 2, "status": "fails at n = 20 (1 objects)", "witness": [0, 1, 2, 3, 4, 3, 4, 2, 3, 4, 3, 1, 2, 3, 2, 3, 1, 2, 3, 2]}
+{"lhs": "diam", "sense": ">=", "rhs": "n/Delta", "source": "miner", "data": "all trees, n <= 16", "touch": 1, "status": "fails at n = 17 (9 objects)", "witness": [0, 1, 2, 2, 2, 1, 2, 2, 2, 1, 2, 2, 2, 1, 2, 2, 2]}
+{"lhs": "diam", "sense": ">=", "rhs": "2*(mu - leaves)", "source": "miner", "data": "all trees, n <= 16", "touch": 1, "status": "fails at n = 18 (21 objects)", "witness": [0, 1, 2, 3, 4, 5, 2, 3, 4, 5, 1, 2, 3, 4, 1, 2, 3, 4]}
+{"lhs": "diam", "sense": ">=", "rhs": "alpha - leaves + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 1, "status": "fails at n = 19 (3 objects)", "witness": [0, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3]}
+{"lhs": "mu", "sense": "<=", "rhs": "n - alpha", "source": "miner", "data": "all trees, n <= 16", "touch": 32506, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "mu", "sense": ">=", "rhs": "n - alpha", "source": "miner", "data": "all trees, n <= 16", "touch": 32506, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "alpha", "sense": "<=", "rhs": "n - mu", "source": "miner", "data": "all trees, n <= 16", "touch": 32506, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "alpha", "sense": ">=", "rhs": "n - mu", "source": "miner", "data": "all trees, n <= 16", "touch": 32506, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "gamma", "sense": "<=", "rhs": "mu", "source": "miner", "data": "all trees, n <= 16", "touch": 14515, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "gamma", "sense": "<=", "rhs": "0.5*(leaves + mu) + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 47, "status": "fails at n = 17 (54 objects)", "witness": [0, 1, 2, 3, 4, 5, 6, 7, 3, 1, 2, 3, 4, 5, 6, 7, 3]}
+{"lhs": "gamma", "sense": ">=", "rhs": "mu - Delta", "source": "miner", "data": "all trees, n <= 16", "touch": 25, "status": "fails at n = 18 (40 objects)", "witness": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 2, 3, 4, 5, 6, 7, 8]}
+{"lhs": "gamma", "sense": ">=", "rhs": "sqrt(mu)", "source": "miner", "data": "all trees, n <= 16", "touch": 14, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "gamma", "sense": ">=", "rhs": "2*(mu/diam)", "source": "miner", "data": "all trees, n <= 16", "touch": 14, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "gamma", "sense": ">=", "rhs": "alpha/Delta", "source": "miner", "data": "all trees, n <= 16", "touch": 14, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "gamma", "sense": ">=", "rhs": "0.5*(alpha - leaves) + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 14, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "gamma", "sense": ">=", "rhs": "0.5*(alpha - Delta) - 1", "source": "miner", "data": "all trees, n <= 16", "touch": 6, "status": "fails at n = 17 (130 objects)", "witness": [0, 1, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2]}
+{"lhs": "gamma", "sense": ">=", "rhs": "2*(mu/alpha)", "source": "miner", "data": "all trees, n <= 16", "touch": 3, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "gamma", "sense": ">=", "rhs": "alpha - leaves - 1", "source": "miner", "data": "all trees, n <= 16", "touch": 3, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "gamma", "sense": ">=", "rhs": "0.5*(diam - alpha) + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 2, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "gamma", "sense": ">=", "rhs": "2*(mu - diam)", "source": "miner", "data": "all trees, n <= 16", "touch": 1, "status": "fails at n = 18 (14 objects)", "witness": [0, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1]}
+{"lhs": "lambda1", "sense": ">=", "rhs": "sqrt(Delta)", "source": "miner", "data": "all trees, n <= 16", "touch": 14, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "wiener", "sense": ">=", "rhs": "Delta*alpha", "source": "miner", "data": "all trees, n <= 16", "touch": 14, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "wiener", "sense": ">=", "rhs": "alpha*leaves", "source": "miner", "data": "all trees, n <= 16", "touch": 14, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "wiener", "sense": ">=", "rhs": "n + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 1, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "wiener", "sense": ">=", "rhs": "mu + n", "source": "miner", "data": "all trees, n <= 16", "touch": 1, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "wiener", "sense": ">=", "rhs": "2*(diam)", "source": "miner", "data": "all trees, n <= 16", "touch": 1, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "wiener", "sense": ">=", "rhs": "mu*n + 1", "source": "miner", "data": "all trees, n <= 16", "touch": 1, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "wiener", "sense": ">=", "rhs": "alpha*diam", "source": "miner", "data": "all trees, n <= 16", "touch": 1, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "wiener", "sense": ">=", "rhs": "2*(Delta*mu)", "source": "miner", "data": "all trees, n <= 16", "touch": 1, "status": "holds on all trees, 17 <= n <= 20", "witness": []}
+{"lhs": "wiener", "sense": ">=", "rhs": "2*(alpha*mu)", "source": "miner", "data": "all trees, n <= 16", "touch": 1, "status": "holds on all trees, 17 <= n <= 20", "witness": []}

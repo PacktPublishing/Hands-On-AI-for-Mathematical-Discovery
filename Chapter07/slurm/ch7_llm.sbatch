@@ -22,7 +22,16 @@ mkdir -p logs "$RUN/llm"
 
 "$(dirname "$VLLM")/python" -c "import vllm; print(vllm.__version__)" \
   > "$RUN/llm/vllm-version.txt"
+nvidia-smi > "$RUN/llm/nvidia-smi.txt"
+# FlashInfer compiles its kernels on first use: it needs nvcc and
+# ninja (pip install ninja into the vLLM environment) on the PATH.
+# One request at a time needs no more than 8 sequences.
+export CUDA_HOME=${CUDA_HOME:-/usr/local/cuda}
+"$CUDA_HOME/bin/nvcc" --version | tail -1 > "$RUN/llm/nvcc-version.txt"
+export VLLM_USE_FLASHINFER_SAMPLER=0
+PATH="$(dirname "$VLLM"):$CUDA_HOME/bin:$PATH" \
 "$VLLM" serve "$MODEL" --port "$PORT" --seed 0 --max-model-len 32768 \
+  --max-num-seqs 8 --gpu-memory-utilization 0.85 \
   > "logs/vllm-$SLURM_JOB_ID.log" 2>&1 &
 SERVER=$!
 trap 'kill $SERVER' EXIT

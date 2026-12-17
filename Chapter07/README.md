@@ -68,3 +68,17 @@ python examples/llm_conjectures.py --url http://localhost:8000/v1
 The first run of `mine_test.py` takes a few minutes, because it
 computes the invariants of all 1,313,516 trees with 17 to 20
 vertices; afterwards the table is loaded from `data/`.
+
+## Recorded runs
+
+| Run | Contents |
+|---|---|
+| `runs/2026-12-17-n12/` | CPU job `slurm/ch7_run.sbatch` on one node with an AMD EPYC 9554 (2 cores): tests, envelope, miner and its test on n = 17..20, regression, power law, sequences with OEIS lookups, genetic program; `env.json` records the environment |
+| `runs/2026-12-18-n33/llm/` | GPU job `slurm/ch7_llm.sbatch` on one NVIDIA RTX PRO 6000 Blackwell (96 GB): vLLM 0.33.0 with `openai/gpt-oss-120b`; the prompt, all five replies (`replies.jsonl`), the tested records (`conjectures.jsonl`), the job's own summary, and `replay.txt`, the output printed in the chapter |
+
+`replay.txt` comes from evaluating the saved replies again, without a
+server:
+
+```bash
+python examples/llm_conjectures.py --replay runs/2026-12-18-n33/llm
+```
