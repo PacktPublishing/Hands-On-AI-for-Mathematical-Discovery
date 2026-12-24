@@ -1,0 +1,1 @@
+{"samples": 2000, "islands": 1, "batch": 32, "strict": true, "seed": 0, "reset_every": 400, "seconds": 10}

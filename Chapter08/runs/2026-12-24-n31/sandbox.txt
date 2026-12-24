@@ -1,0 +1,7 @@
+endless loop  5.0 s error: killed
+imports os    0.0 s rejected: import os
+reads a file  0.0 s rejected: name open
+dunder trick  0.0 s rejected: attribute __mro__; attribute __class__
+uses 8 GB     0.1 s error: MemoryError
+floats        0.1 s not a tree on 200 vertices
+prints        0.1 s ok

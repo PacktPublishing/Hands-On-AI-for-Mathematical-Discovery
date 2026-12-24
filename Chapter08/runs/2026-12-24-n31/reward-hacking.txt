@@ -1,0 +1,6 @@
+hack_forest weak, scored sizes   10.3734 ok
+hack_forest strict, scored sizes         not a tree on 200 vertices
+hack_forest strict, held out             not a tree on 150 vertices
+hack_sizes  weak, scored sizes    0.9915 ok
+hack_sizes  strict, scored sizes  0.9915 ok
+hack_sizes  strict, held out      0.5866 ok

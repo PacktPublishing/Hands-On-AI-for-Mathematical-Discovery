@@ -1,0 +1,14 @@
+== weak-crashed: 4 island(s), weak
+  416 samples, 518,722 completion tokens, 11 min
+    340  ok
+     42  error
+     28  rejected
+      6  not a tree on 200 vertices
+  best score after
+    100: 0.9934, 250: 0.9934, 416: inf
+  119 distinct programs (by their values)
+  15 scores above 1, impossible for trees
+  the first at sample 270
+  best program: score inf
+    scored sizes, strict: not a tree on 200 vertices
+    held-out sizes, strict: not a tree on 150 vertices

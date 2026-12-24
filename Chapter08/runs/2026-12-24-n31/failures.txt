@@ -1,0 +1,28 @@
+== islands4: 249 failed samples
+     79  error: killed
+     41  rejected: import typing
+     33  not a tree on 200 vertices
+     19  error: AssertionError
+     15  rejected: import random
+     15  error: IndexError: list index out of range
+== islands1: 175 failed samples
+     83  error: killed
+     24  rejected: import random
+     16  error: NameError: name 'sys' is not defined. Did you forge
+      8  error: IndexError: list assignment index out of range
+      7  not a tree on 200 vertices
+      4  rejected: import sys
+== weak: 221 failed samples
+    143  rejected: import typing
+     54  error: killed
+      4  not a tree on 200 vertices
+      4  rejected: import random
+      2  error: NameError: name 'sys' is not defined. Did you forge
+      2  error: TypeError: can't multiply sequence by non-int of ty
+== weak-crashed: 76 failed samples
+     32  error: killed
+     23  rejected: import typing
+      6  not a tree on 200 vertices
+      3  rejected: import random
+      3  error: NameError: name 'sys' is not defined. Did you forge
+      2  rejected: import sys

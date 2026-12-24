@@ -1,0 +1,16 @@
+== islands1: 1 island(s), strict
+  2000 samples, 2,829,967 completion tokens, 61 min
+   1825  ok
+    130  error
+     34  rejected
+      7  not a tree on 200 vertices
+      3  no code in reply
+      1  not a tree on 1000 vertices
+  best score after
+    100: 0.9517, 250: 0.9871, 500: 0.9871, 1000: 0.9871, 2000: 0.9922
+  738 distinct programs (by their values)
+  best program: score 0.9922
+    scored sizes, strict: ok 0.9922
+    held-out sizes, strict: ok 0.9913
+    n = 4000: lambda1 + mu = 30.063434
+    independently:           30.063434

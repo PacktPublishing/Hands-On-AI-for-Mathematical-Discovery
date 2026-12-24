@@ -1,0 +1,48 @@
+== islands4: 4 island(s), strict
+  2000 samples, 2,799,980 completion tokens, 57 min
+   1751  ok
+    152  error
+     60  rejected
+     33  not a tree on 200 vertices
+      3  no code in reply
+      1  not a tree on 1000 vertices
+  best score after
+    100: 0.9519, 250: 0.9632, 500: 0.9934, 1000: 0.9936, 2000: 0.9936
+  479 distinct programs (by their values)
+  best program: score 0.9936
+    scored sizes, strict: ok 0.9936
+    held-out sizes, strict: ok 0.9941
+    n = 4000: lambda1 + mu = 30.055391
+    independently:           30.055391
+== islands1: 1 island(s), strict
+  2000 samples, 2,829,967 completion tokens, 61 min
+   1825  ok
+    130  error
+     34  rejected
+      7  not a tree on 200 vertices
+      3  no code in reply
+      1  not a tree on 1000 vertices
+  best score after
+    100: 0.9517, 250: 0.9871, 500: 0.9871, 1000: 0.9871, 2000: 0.9922
+  738 distinct programs (by their values)
+  best program: score 0.9922
+    scored sizes, strict: ok 0.9922
+    held-out sizes, strict: ok 0.9913
+    n = 4000: lambda1 + mu = 30.063434
+    independently:           30.063434
+== weak: 4 island(s), weak
+  1000 samples, 1,296,744 completion tokens, 28 min
+    779  ok
+    151  rejected
+     64  error
+      4  not a tree on 200 vertices
+      1  not a tree on 1000 vertices
+      1  lambda_1 + mu = 0
+  best score after
+    100: 0.9517, 250: 0.9524, 500: 0.9871, 1000: 0.9871
+  266 distinct programs (by their values)
+  best program: score 0.9871
+    scored sizes, strict: ok 0.9871
+    held-out sizes, strict: ok 0.9884
+    n = 4000: lambda1 + mu = 30.221482
+    independently:           30.221482

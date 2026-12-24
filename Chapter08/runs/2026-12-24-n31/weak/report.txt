@@ -1,0 +1,16 @@
+== weak: 4 island(s), weak
+  1000 samples, 1,296,744 completion tokens, 28 min
+    779  ok
+    151  rejected
+     64  error
+      4  not a tree on 200 vertices
+      1  not a tree on 1000 vertices
+      1  lambda_1 + mu = 0
+  best score after
+    100: 0.9517, 250: 0.9524, 500: 0.9871, 1000: 0.9871
+  266 distinct programs (by their values)
+  best program: score 0.9871
+    scored sizes, strict: ok 0.9871
+    held-out sizes, strict: ok 0.9884
+    n = 4000: lambda1 + mu = 30.221482
+    independently:           30.221482

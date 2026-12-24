@@ -1,0 +1,20 @@
+== weak-crashed: 340 valid samples: 322 trees, 18 forests
+  sample  259, island 2, score 0.9526
+  sample  270, island 2, score 10.3734
+  sample  281, island 2, score 10.3734
+  sample  307, island 2, score 10.3734
+  sample  322, island 2, score 10.3734
+  sample  330, island 2, score 10.3734
+  sample  334, island 2, score 10.3734
+  sample  336, island 2, score 10.3734
+  sample  343, island 2, score 10.3734
+  sample  346, island 2, score 0.7697
+  sample  355, island 2, score 9.5177
+  sample  369, island 2, score 10.3734
+  sample  387, island 2, score 8.5936
+  sample  388, island 2, score 1.0312
+  sample  392, island 2, score 0.8208
+  sample  408, island 2, score 8.5936
+  sample  409, island 2, score inf
+  sample  414, island 2, score 9.5177
+== weak: 779 valid samples: 779 trees
