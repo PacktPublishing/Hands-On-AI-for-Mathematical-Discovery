@@ -1,0 +1,9 @@
+certified: lambda_1 in [12.980776065011, 12.980776065014]
+seed 0: +12.980776065013, residual 6e-14, inside
+seed 1: +12.980776065013, residual 4e-14, inside
+seed 2: -12.980776065013, residual 3e-14, outside
+seed 3: -12.980776065013, residual 4e-14, outside
+seed 4: +12.980776065013, residual 5e-14, inside
+seed 5: +12.980776065013, residual 5e-14, inside
+seed 6: -12.980776065013, residual 4e-14, outside
+seed 7: -12.980776065013, residual 3e-14, outside

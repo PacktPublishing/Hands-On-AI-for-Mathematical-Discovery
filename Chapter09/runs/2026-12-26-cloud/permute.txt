@@ -1,0 +1,4 @@
+chain     20 labelings: min 27.303005217723094
+                        max 27.303005217723147
+islands1  20 labelings: min 27.30300521772312
+                        max 27.303005217723133

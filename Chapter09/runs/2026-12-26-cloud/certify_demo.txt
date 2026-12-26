@@ -1,0 +1,9 @@
+chain, n = 1000: Lanczos says 12.980776065012723
+  lambda_1 in [12.9807760650113, 12.9807760650137]
+  mu = 6, width 2.3e-12, producer 2 ms, checker 1 ms
+islands4, n = 1000: Lanczos says 12.978121203026499
+  lambda_1 in [12.9781212030261, 12.9781212030268]
+  mu = 6, width 6.0e-13, producer 1 ms, checker 1 ms
+chain, n = 10000: Lanczos says 26.767517628804896
+  lambda_1 in [26.7675176284599, 26.7675176289142]
+  mu = 14, width 4.5e-10, producer 9 ms, checker 7 ms

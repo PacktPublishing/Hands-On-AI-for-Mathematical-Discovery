@@ -1,0 +1,28 @@
+n = 777, chain: mu = 6, lambda_1^2 = 131.00000000000009
+  Chapter 8's floats: lambda_1 + mu = 17.445523142259596
+  hubs: 4 of degree 129, 2 of degree 130
+  quotient 17 x 17, equitable True
+  factor x**2 - 131 (SymPy): True, remainder (FLINT): 0
+  eigenvalues above sqrt(131): 0, at: 1
+n = 777, islands1: mu = 6, lambda_1^2 = 130.99999999999997
+  Chapter 8's floats: lambda_1 + mu = 17.445523142259596
+  hubs: 1 of degree 126, 5 of degree 130
+  quotient 17 x 17, equitable True
+  factor x**2 - 131 (SymPy): True, remainder (FLINT): 0
+  eigenvalues above sqrt(131): 0, at: 1
+lambda_1(chain) - lambda_1(islands1) at 4096 bits:
+  [+/- 2.18e-2453], sign None
+n = 3000, chain: mu = 9, lambda_1^2 = 334.99999999999955
+  Chapter 8's floats: lambda_1 + mu = 27.303005217723115
+  hubs: 7 of degree 333, 2 of degree 334
+  quotient 26 x 26, equitable True
+  factor x**2 - 335 (SymPy): True, remainder (FLINT): 0
+  eigenvalues above sqrt(335): 0, at: 1
+n = 3000, islands1: mu = 9, lambda_1^2 = 334.99999999999983
+  Chapter 8's floats: lambda_1 + mu = 27.303005217723122
+  hubs: 1 of degree 327, 8 of degree 334
+  quotient 26 x 26, equitable True
+  factor x**2 - 335 (SymPy): True, remainder (FLINT): 0
+  eigenvalues above sqrt(335): 0, at: 1
+lambda_1(chain) - lambda_1(islands1) at 4096 bits:
+  [+/- 1.01e-2442], sign None

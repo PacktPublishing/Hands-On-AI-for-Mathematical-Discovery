@@ -1,0 +1,12 @@
+n = 777, chain: q has degree 6, 6 distinct zeros, all found
+  the largest lies in 131 + [+/- 7.65e-3], others below: True
+  this ball contains 131: True, q(131) = 0
+n = 777, islands1: q has degree 6, 3 distinct zeros, all found
+  the largest lies in 131 + [+/- 8.53e-3], others below: True
+  this ball contains 131: True, q(131) = 0
+n = 3000, chain: q has degree 9, 9 distinct zeros, all found
+  the largest lies in 335 + [+/- 7.94e-4], others below: True
+  this ball contains 335: True, q(335) = 0
+n = 3000, islands1: q has degree 9, 3 distinct zeros, all found
+  the largest lies in 335 + [+/- 4.83e-3], others below: True
+  this ball contains 335: True, q(335) = 0

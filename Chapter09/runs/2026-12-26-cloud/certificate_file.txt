@@ -1,0 +1,15 @@
+wrote chain-10000.json, 304,592 bytes
+checked in a separate process, NumPy loaded: False
+{
+ "object": "chain of stars, n = 10000",
+ "lambda_1": "[26.767517628459, 26.767517628915]",
+ "mu": 14,
+ "level": 4,
+ "certificate": "chain-10000.json",
+ "sha256": "fa7f224485d0f631...",
+ "checker": "cert.check, python-flint only",
+ "relies on": [
+  "Collatz-Wielandt bounds",
+  "a matching never exceeds a cover"
+ ]
+}

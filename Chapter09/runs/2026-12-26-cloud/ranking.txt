@@ -1,0 +1,12 @@
+chain     score    [0.99356015, 0.99356016]
+          held out [0.99476204, 0.99476205]
+islands4  score    [0.99359201, 0.99359202]
+          held out [0.99406894, 0.99406895]
+islands1  score    [0.99223421, 0.99223422]
+          held out [0.99129268, 0.99129269]
+weak      score    [0.98712555, 0.98712556]
+          held out [0.98844912, 0.98844913]
+islands4 against the chain at 31 sizes: 9 wins, 22 losses
+islands1 against the chain at 31 sizes: 15 wins, 14 losses
+  undecided at n = 777, 3000
+weak against the chain at 31 sizes: 0 wins, 31 losses

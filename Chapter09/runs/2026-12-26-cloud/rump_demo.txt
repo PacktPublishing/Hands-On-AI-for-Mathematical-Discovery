@@ -1,0 +1,7 @@
+floating point,  24 bits: 1.172603965
+floating point,  53 bits: 1.17260394
+floating point, 113 bits: 1.17260394
+exact rational: -54767/66192 = -0.8273960599
+exact, without the last term x/(2y): -2
+ball, 53 bits: [+/- 5.04e+21]
+sign -1, decided at 212 bits: [-0.8273960600, -0.8273960599]

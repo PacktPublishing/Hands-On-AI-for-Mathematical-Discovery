@@ -1,0 +1,20 @@
+p has degree 17, a zero of order 5 at 0, and
+q(166 + x) = x^6 + (-3)*x^5 + (-3)*x^4 + 12*x^3 + (-9)*x + 1
+p(x) on [-14, 14]       0 proven,  6956 undecided,  17299 pieces
+q(t) on [0, 200]        0 proven, 56810 undecided, 148255 pieces
+q(166 + x), same range  6 proven,     0 undecided,    205 pieces
+p near 0, tol 1e-03     0 proven,     7 undecided,    137 pieces
+p near 0, tol 1e-06     0 proven,     7 undecided,    269 pieces
+p near 0, tol 1e-09     0 proven,     6 undecided,    391 pieces
+p / gcd(p, p') near 0   1 proven,     0 undecided,      1 pieces
+the zeros of q:
+  [164.2834506902, 164.2834506903]
+  [165.0574647032, 165.0574647033]
+  [166.1129734150, 166.1129734151]
+  [167.1609420344, 167.1609420345]
+  [167.8846219069, 167.8846219070]
+  [168.5005472500, 168.5005472501]
+radius of the largest, step by step:
+  5e-03, 2e-04, 8e-08, 4e-15, 4e-30, 2e-59
+lambda_1 in [12.9807760650127201889210, 12.9807760650127201889211]
+inside the Collatz-Wielandt bounds: True
