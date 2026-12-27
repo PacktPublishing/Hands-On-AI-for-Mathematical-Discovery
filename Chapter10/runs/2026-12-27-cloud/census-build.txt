@@ -1,0 +1,10 @@
+✔ [5644/5656] Built Census.N16 (367s)
+✔ [5646/5656] Built Census.N17 (493s)
+✔ [5650/5656] Built Census.N18 (822s)
+✔ [5652/5656] Built Census.Result (1.6s)
+✔ [5654/5656] Built Census (1.0s)
+Build completed successfully (5656 jobs).
+
+real	19m54.607s
+user	21m59.989s
+sys	0m36.296s

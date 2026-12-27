@@ -1,0 +1,4 @@
+  552  error -> error
+   11  error -> proved
+    4  forbidden -> forbidden
+    3  proved -> proved

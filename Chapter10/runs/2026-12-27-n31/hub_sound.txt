@@ -1,0 +1,25 @@
+  induction j with
+  | zero =>
+      have h0 : False := by
+        simpa [hub] using h
+      cases h0
+  | succ j ih =>
+      have h' :
+          hub n P k j ∨
+            good (n - 1)
+              (children P j (n - 1 - j) +
+                (bif Nat.blt (par P j) j then 1 else 0)) k := by
+        simpa [hub, Bool.or_eq_true] using h
+      cases h' with
+      | inl hprev =>
+          have hle : j ≤ n := Nat.le_of_succ_le hj
+          exact ih hle hprev
+      | inr hgood =>
+          have hlt : j < n := Nat.lt_of_succ_le hj
+          let c : Fin n := ⟨j, hlt⟩
+          refine ⟨c,
+            children P c (n - 1 - c) +
+              (bif Nat.blt (par P c) c then 1 else 0),
+            ?_, ?_⟩
+          · exact (children_le n P c)
+          · simpa [c] using hgood

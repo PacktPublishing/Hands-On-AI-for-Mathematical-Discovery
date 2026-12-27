@@ -1,0 +1,18 @@
+con-ron: reading census.ndjson
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: parse done: 35678 fold records — the file's 35678, 0 built-in prelude records synthesised; store 3789232 expression, 1894 level, 217624 name nodes t=1.364s (parse 1.364s)
+con-ron: checking: 35678 declarations on 2 workers t=1.364s
+con-ron: check 34703 (97%) t=31.996s
+con-ron: check 34783 (97%) t=63.308s
+con-ron: check 34875 (97%) t=94.277s
+con-ron: check 35026 (98%) t=125.005s
+con-ron: check 35108 (98%) t=155.445s
+con-ron: check 35190 (98%) t=185.708s
+con-ron: check 35274 (98%) t=217.180s
+con-ron: check 35358 (99%) t=248.416s
+con-ron: check 35442 (99%) t=278.939s
+con-ron: check done: 35678 declarations t=308.184s (check 306.820s)
+con-ron: done: parse 1.364s, check 306.820s, 2 workers t=308.184s
+con-ron: accepted 35678 declarations (--verified)
+308.19s 1152980kB
+exit 0

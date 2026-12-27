@@ -1,0 +1,5 @@
+a b : ℕ
+h : a ≤ b
+step : a * b ≤ b * b
+⊢ a * a ≤ b * b
+'square_le'' does not depend on any axioms

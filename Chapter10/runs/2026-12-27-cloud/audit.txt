@@ -1,0 +1,16 @@
+@lower_bound : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : 
+DecidableEq V] (G : SimpleGraph V)
+  [inst_2 : DecidableRel G.Adj],
+  G.Connected → 3 * ((↑(Fintype.card V) - 1) / 4) ^ (1 / 3) ≤ 
+lambdaOne G + ↑(matchingNumber G)
+'lower_bound' depends on axioms: [propext, Classical.choice, 
+Quot.sound]
+not_conjecture : ¬Conjecture
+'not_conjecture' depends on axioms: [propext, Classical.choice, 
+Quot.sound]
+smallest_counterexample : (∀ (n : ℕ) (G : SimpleGraph (Fin n)) 
+[inst : DecidableRel G.Adj],
+    3 ≤ n → n ≤ 17 → G.Connected → Holds G) ∧
+  ∃ p, (treeOn 18 p).Connected ∧ ¬Holds (treeOn 18 p)
+'smallest_counterexample' depends on axioms: [propext, 
+Classical.choice, Quot.sound]

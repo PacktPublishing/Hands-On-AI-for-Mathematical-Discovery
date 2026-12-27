@@ -1,0 +1,16 @@
+examples/Fails.lean:6:50: error: linarith failed to find a 
+contradiction
+case h1
+n : ℕ
+h : 2 ≤ n
+a✝ : n - 1 + 1 < n
+⊢ False
+failed
+examples/Fails.lean:9:45: error: linarith failed to find a 
+contradiction
+s m : ℝ
+hs : 0 ≤ s
+hm : 0 ≤ m
+a✝ : (s + m) ^ 3 < 27 / 4 * (m * s ^ 2)
+⊢ False
+failed

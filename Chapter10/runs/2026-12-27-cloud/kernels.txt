@@ -1,0 +1,5 @@
+leanchecker: accepted
+lean4lean: accepted
+nanoda: accepted
+con-leche: accepted
+con-ron: accepted

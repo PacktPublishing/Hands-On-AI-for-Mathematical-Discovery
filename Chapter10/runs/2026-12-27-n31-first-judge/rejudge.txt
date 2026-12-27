@@ -1,0 +1,19 @@
+  552  error -> error
+   11  error -> proved
+    4  forbidden -> forbidden
+    3  proved -> proved
+proved after all: free_of_and_eq_zero, chain 0, round 1
+proved after all: free_of_and_eq_zero, chain 0, round 2
+proved after all: free_of_and_eq_zero, chain 1, round 5
+proved after all: free_of_and_eq_zero, chain 1, round 6
+proved after all: free_of_and_eq_zero, chain 1, round 7
+proved after all: free_of_and_eq_zero, chain 1, round 8
+proved after all: free_of_and_eq_zero, chain 2, round 2
+proved after all: free_of_and_eq_zero, chain 2, round 4
+proved after all: free_of_and_eq_zero, chain 3, round 1
+proved after all: free_of_and_eq_zero, chain 3, round 2
+proved after all: free_of_and_eq_zero, chain 3, round 3
+
+real	8m7.873s
+user	13m14.225s
+sys	2m26.390s

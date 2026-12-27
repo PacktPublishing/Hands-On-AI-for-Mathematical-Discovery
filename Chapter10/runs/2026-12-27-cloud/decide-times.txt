@@ -1,0 +1,10 @@
+imports only                          1.8 s
+11 trees, native_decide               1.8 s
+11 trees, legs of 500                 1.8 s
+11 trees, decide +kernel              1.9 s
+1301 trees, native_decide             1.9 s
+1301 trees, legs of 500               8.6 s
+1301 trees, decide +kernel            8.2 s
+7741 trees, native_decide             2.1 s
+7741 trees, legs of 500              40.3 s
+7741 trees, decide +kernel           13.1 s  out of memory

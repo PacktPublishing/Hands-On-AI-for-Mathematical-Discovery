@@ -1,0 +1,4 @@
+Try this:
+  [apply] exact Finset.card_le_card h
+Try this:
+  [apply] exact div_le_iff₀ h

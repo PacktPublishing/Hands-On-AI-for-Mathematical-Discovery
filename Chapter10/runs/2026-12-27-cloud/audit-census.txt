@@ -1,0 +1,9 @@
+Walk.trees_hold : ∀ (n : ℕ), 2 ≤ n → n ≤ 17 → ∀ G ∈ 
+Walk.visits n (Walk.count n) (Walk.first n), Holds (Walk.tree n G)
+'Walk.trees_hold' depends on axioms: [propext, Classical.choice, 
+Quot.sound]
+Walk.only_broom : ∀ G ∈ Walk.visits 18 (Walk.count 18) 
+(Walk.first 18),
+  ¬Holds (Walk.tree 18 G) ↔ G = 20906309949935723042
+'Walk.only_broom' depends on axioms: [propext, Classical.choice, 
+Quot.sound]

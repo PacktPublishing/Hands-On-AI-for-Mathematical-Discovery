@@ -1,0 +1,4 @@
+no overflow, no access outside an array, up to 32 vertices:
+VERIFICATION SUCCESSFUL
+matched edges share no vertex, up to 18 vertices:
+VERIFICATION SUCCESSFUL

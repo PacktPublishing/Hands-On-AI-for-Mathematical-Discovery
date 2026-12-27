@@ -1,0 +1,16 @@
+div_le_iff:
+    ENNReal.div_le_iff
+    le_div_iff₀
+    div_le_iff₀
+Finset.not_mem_empty:
+    Finset.notMem_empty
+    Array.not_mem_empty
+    Vector.not_mem_empty
+Finset.mem_neighborFinset:
+    SimpleGraph.mem_neighborFinset
+    Finset.mem_smul_finset
+    Finset.mem_vadd_finset
+Finset.card_le_of_subset:
+    Finset.eq_of_subset_of_card_le
+    Finset.eq_iff_card_le_of_subset
+    Finset.subset_iff_eq_of_card_le
