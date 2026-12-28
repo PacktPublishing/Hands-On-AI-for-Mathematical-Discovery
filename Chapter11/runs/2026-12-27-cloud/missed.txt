@@ -1,0 +1,16 @@
+4991 unknowns, 232 levels below 290
+windows  per window     merged with tolerance
+every    levels        1e-8   1e-4   1e-3
+   10       20           232    228    176
+   10       30           232    228    176
+   10       40           232    228    176
+   20       20           218    214    166
+   20       30           232    228    176
+   20       40           232    228    176
+   30       20           169    165    127
+   30       30           220    216    166
+   30       40           232    228    176
+
+windows with a count at both ends:
+levels at the edges 0 17 46 93 134 188 232
+levels found        0 17 46 93 134 188 232

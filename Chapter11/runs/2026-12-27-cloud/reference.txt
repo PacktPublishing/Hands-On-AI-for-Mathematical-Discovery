@@ -1,0 +1,5 @@
+degree 48: 2050 levels in 11 s
+degree 56: 2050 levels in 39 s
+degree 64: 2050 levels in 145 s
+degree 48 against 64: median 2e-13, largest 1e-03
+degree 56 against 64: median 7e-14, largest 1e-07

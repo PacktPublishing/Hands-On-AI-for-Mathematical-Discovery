@@ -1,0 +1,10 @@
+error at level         1      10     100    1000    2000  levels
+arpack_h006        4e-04   3e-04   5e-04   3e-03   6e-03    2000
+slicing_h006       4e-04   3e-04   5e-04   3e-03   6e-03    2034
+slicing_h003       9e-05   8e-05   1e-04   3e-04   4e-04    2050
+bessel_galerkin    2e-06   5e-06   5e-05   2e-04   4e-03    2000
+error at h = 0.06 over error at h = 0.03, median:
+  levels 1 to 20: 4.1
+  levels 81 to 120: 4.9
+  levels 901 to 1100: 10.4
+  levels 1801 to 2000: 12.0

@@ -1,0 +1,16 @@
+                   alone     with Python and judge
+body               right     accepted  at once  replies
+ellipsoid           0/32         0/32        0     12.0
+ellipsoid, gap      0/20         0/20        0     12.0
+ball                0/4          0/4         0     12.0
+box                 3/12         0/12        0     12.0
+cylinder            0/12         0/12        0     12.0
+cylinder, gap       0/4          1/4         0     11.2
+half ball           0/12         0/12        0     12.0
+all                 3/96         1/96        0
+
+alone: {'wrong body': 88, 'wrong size': 3, 'wrong gap': 2, 'right': 3}
+with tools: 524 submissions not accepted
+  0 of them within 1 % on the levels it knew
+alone: 96 conversations, 96 replies, 639,454 tokens, 0 failed requests
+tools: 96 conversations, 1149 replies, 2,512,708 tokens, 0 failed requests

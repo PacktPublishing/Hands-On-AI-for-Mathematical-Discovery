@@ -1,0 +1,12 @@
+levels 5.27097263 7.85552722 10.00392678
+start (1, 1.2, 1.4) -> 1.0000000000 1.5000000000 2.3000000000
+start (1.5, 2, 2.5) -> 1.0000000000 1.5000000000 2.3000000000
+start (0.7, 1, 3) -> 1.0000000000 1.5000000000 2.3000000000
+200 random ellipsoids, 5 starts each: 968 times the same axes,
+0 times others, 32 times no convergence
+
+error of the axes for errors of 1e-4 in the levels
+levels used        3        4        6       10       20
+(1, 1.3, 1.6)  3e-04    2e-04    2e-04    1e-04    7e-05
+(1, 1.5, 2.3)  4e-04    3e-04    2e-04    1e-04    7e-05
+(1, 1.5, 3.5)  6e-01    3e-04    2e-04    1e-04    8e-05

@@ -1,0 +1,10 @@
+1057 replies, 902 submissions, 15 accepted
+first reply is a submission: 69 of 96 conversations
+no experiment at all: 56 of 96
+rejected bodies that are off by more than 1 %: 629
+  with a text that claims six digits or more: 306
+a rejected body submitted again, unchanged: 142
+52 conversations about ellipsoids
+  with a program that calls ellipsoid(): 11
+  with an ellipsoid submitted and judged: 3
+solved at least once: 3 of 3 box, 4 of 4 cylinder, 0 of 3 half ball

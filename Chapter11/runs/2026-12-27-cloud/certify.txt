@@ -1,0 +1,13 @@
+semi-axes 1.000000000000 1.300000000000 1.690000000000
+  an eigenvalue in 6.339169383710 +- 3e-13   (6 s)
+  an eigenvalue in 10.534609487201 +- 1e-09   (3 s)
+  an eigenvalue in 12.529084096617 +- 2e-09   (3 s)
+  an eigenvalue in 15.752372427782 +- 1e-08   (3 s)
+semi-axes 0.897831607867 1.655134375918 1.685568057272
+  an eigenvalue in 6.339169383707 +- 5e-13   (7 s)
+  an eigenvalue in 10.534609487198 +- 2e-09   (4 s)
+  an eigenvalue in 10.644728770055 +- 2e-09   (4 s)
+  an eigenvalue in 15.752372427779 +- 3e-08   (7 s)
+levels 1 differ by at most 4e-12
+levels 2 differ by at most 3e-09
+levels 4 differ by at most 4e-08

@@ -1,0 +1,23 @@
+body, semi-axes 1, 1.3, 1.69
+  at most 5 eigenvalues below 16.11: 13824 elements, h = 0.177, loss 5.5 %
+  level 1, even         6.3391693837 +- 3e-13
+  level 2, odd in z     10.5346094872 +- 1e-09
+  level 3, odd in y     12.5290840966 +- 2e-09
+  level 4, odd in x     15.7523724278 +- 1e-08
+  level 5, even         16.0955141993 +- 3e-08
+box around the twin, semi-axes 0.8978316079 1.6551343759 1.6855680573
+  at most 5 eigenvalues below 15.78: 13824 elements, h = 0.183, loss 5.8 %
+  level 1, even         6.3391693837 +- 2e-06
+  level 2, odd in z     10.5346094872 +- 4e-06
+  level 3, odd in y     10.6447287701 +- 4e-06
+  level 4, even         15.7523724278 +- 7e-06
+  level 5, odd in y, z  15.7686894370 +- 7e-06
+Jacobian matrix of levels 1, 2, 4 on the box
+      3.1025    3.4627    3.4843   +- 0.0403
+      3.6616    4.1944   12.6748   +- 0.0823
+      4.1788   12.2621   17.3092   +- 0.2256
+  x_1: shift 5.9e-09, contraction 0.171, together 0.200 of the radius
+  x_2: shift 5.8e-09, contraction 0.145, together 0.174 of the radius
+  x_3: shift 4.7e-10, contraction 0.047, together 0.050 of the radius
+PROVED: exactly one x in the box has the levels 1, 2, 4 of
+the body   (260 s)
