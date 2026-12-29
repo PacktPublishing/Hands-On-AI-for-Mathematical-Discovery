@@ -1,0 +1,6 @@
+3039351 fields with 1000 < D < 1e7, 729 of 729 patterns occur
+patterns without class number 1: 537
+  forced even by genus theory, without the size of D: 441
+  forced even by genus theory, with the size of D: 537
+fields with odd h in a forced zone: 0
+patterns with >= 20 fields of odd h > 1, none with h = 1: 0

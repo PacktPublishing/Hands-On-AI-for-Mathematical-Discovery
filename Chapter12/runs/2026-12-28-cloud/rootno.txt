@@ -1,0 +1,9 @@
+34898 isogeny classes, 48.2% with w = +1
+24.4% semistable with all bad p < 1000
+features                     accuracy   those
+a_p, all p < 1000             0.7908   0.7594
+a_p, bad p only               0.5133   0.5218
+a_p, good p only              0.7910   0.7581
+all a_p and prod(-a_p)        0.8321   0.9998
+no model: -prod(-a_p)                  1.0000
+no model: sum, p < 100        0.6497

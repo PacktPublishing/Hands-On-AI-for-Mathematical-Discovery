@@ -1,0 +1,11 @@
+322206 fields with D < 2e6, 1177156 above
+rule                         D < 2e6   D > 2e6
+logistic regression, a_p      0.9761    0.9506
+formula of 2023               0.9799    0.9801
+same, with pi/2               0.9799    0.9817
+genus theory                  1.0000    1.0000
+weight if p = 2        ramifies: mean   7.47, from  7.47 to  7.47
+weight if p = 1 mod 4  ramifies: mean  11.38, from  9.77 to 20.18
+weight if p = 3 mod 4  ramifies: mean   2.54, from -0.18 to  6.01
+errors of the formula with pi/2: 28081
+  of them D = 8q with a prime q = 1 mod 4: 28081

@@ -1,0 +1,5 @@
+303968 imaginary fields with |D| < 1000000 in 31 s, PARI (2, 19, 1)
+3039653 real fields with |D| < 10000000 in 828 s, PARI (2, 19, 1)
+7747 classes with 2048 < N <= 4096 in 15 s
+16769 classes with 4096 < N <= 8192 in 64 s
+34898 classes with 8192 < N <= 16384 in 262 s

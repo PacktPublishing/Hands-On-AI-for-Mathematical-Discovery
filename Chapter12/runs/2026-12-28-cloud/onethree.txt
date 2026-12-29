@@ -1,0 +1,9 @@
+105898 fields for training, 102300 for testing, half h = 3
+features                accuracy
+a_p                       0.4966
+a_p, n, p1, p2            0.5006
+a_p, log D                0.4995
+a_p, log R                0.6345
+log D, log R              0.7362
+a_p, log D, log R         0.9340
+no model: Dirichlet       1.0000
