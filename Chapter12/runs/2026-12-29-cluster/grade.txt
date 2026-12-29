@@ -1,0 +1,7 @@
+card       right  wrong  no line  most frequent name
+onethree      16      0        0  dirichlet class‑number f
+onetwo        15      1        0  gauss's genus theory.
+bad           11      4        1  rohrlich’s root‑number f
+good           9      3        4  none.
+local         14      0        2  none
+euler         15      0        1  dirichlet class‑number f

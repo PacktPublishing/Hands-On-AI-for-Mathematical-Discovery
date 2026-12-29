@@ -1,0 +1,10 @@
+predictions.json, SHA-256 910b832e403544a0
+PASS  parity    100.0000% of 27356671 fields
+PASS  certify   2000 of 2000 by bnfcertify
+PASS  zones     odd h in a forced zone: 0, patterns without h = 1: 0
+PASS  torsion   mean |Cl(3)| = 1.2987 +- 0.0001, predicted 1.2987
+PASS  cells     p = 0.94, 0.85
+PASS  onethree  a_p alone: 0.4995 on 1720934 fields
+PASS  murmur    correlation 0.999, scale 1.025, deviation 0.19
+PASS  rootno    w = -prod(-a_p) for 100.00% of 150381 semistable
+PASS  transfer  from 2^13 < N <= 2^14 to 2^17 < N <= 2^18: 0.5623

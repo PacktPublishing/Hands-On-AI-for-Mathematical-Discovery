@@ -1,0 +1,6 @@
+30396324 real fields with |D| < 100000000 in 252 s, PARI (2, 19, 1)
+34898 classes with 8192 < N <= 16384 in 37 s
+72274 classes with 16384 < N <= 32768 in 75 s
+145332 classes with 32768 < N <= 65536 in 153 s
+291921 classes with 65536 < N <= 131072 in 378 s
+573249 classes with 131072 < N <= 262144 in 1195 s

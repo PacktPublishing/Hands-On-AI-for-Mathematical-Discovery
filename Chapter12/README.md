@@ -9,6 +9,9 @@ that were written down before the data to test them existed.
     python -m unittest discover -s tests
     ./run_all.sh            # data and all examples, 30 minutes
 
+The recorded run `2026-12-28-cloud` predates `examples/constants.py`
+in `run_all.sh`; its `constants.txt` was run right after it.
+
 | Folder | Content |
 |---|---|
 | `arith/` | quadratic fields and elliptic curves with PARI, genus theory, independent checks of the labels, the constant of a theorem |
@@ -60,3 +63,4 @@ asks gpt-oss-120b on one GPU. On rci-head:
 | Folder in `runs/` | What | Where |
 |---|---|---|
 | `2026-12-28-cloud` | `run_all.sh` | two cores in the cloud |
+| `2026-12-29-cluster` | the large run and the detective, see its README | 128 cores and one GPU of the EDIH Hamburg |

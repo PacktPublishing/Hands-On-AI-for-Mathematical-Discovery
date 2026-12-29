@@ -48,7 +48,10 @@ with squarefree N whose prime factors are all below 1000: without
 the extra column 0.7594; with it 0.9998; with only the a_p of
 primes dividing N and no extra column 0.5218.""",
          ("local root", "rohrlich", "multiplicative",
-          "local factor", "w_p", "deligne", "local sign")),
+          "local factor", "w_p", "deligne", "local sign",
+          # added after reading the answers of 2026-12-29:
+          "epsilon", "factoris", "factoriz", "product formula",
+          "dokchitser")),
     Card("good", """Isogeny classes of elliptic curves over Q from
 Cremona's tables. Target: the root number w = +1 or -1. Features:
 a_p / sqrt(p) for the primes p < 1000 that do not divide the

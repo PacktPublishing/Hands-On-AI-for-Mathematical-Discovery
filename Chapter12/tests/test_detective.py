@@ -17,6 +17,14 @@ class Grade(unittest.TestCase):
         self.assertEqual(verdict("genus theory explains it", card),
                          "no line")
 
+    def test_markdown_and_dashes(self):
+        local = next(c for c in CARDS if c.name == "local")
+        euler = next(c for c in CARDS if c.name == "euler")
+        for reply in ("**THEOREM:** none.", "**THEOREM: none**"):
+            self.assertEqual(verdict(reply, local), "right")
+        reply = "THEOREM: the class\u2011number formula"
+        self.assertEqual(verdict(reply, euler), "right")
+
     def test_cards_do_not_give_away_the_answer(self):
         for card in CARDS:
             text = card.text.lower()
