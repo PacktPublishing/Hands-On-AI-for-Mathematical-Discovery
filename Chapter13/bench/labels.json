@@ -1,0 +1,389 @@
+{
+ "checked_to": 22,
+ "labels": {
+  "Delta <= leaves": {
+   "count": 0,
+   "first_fail": null
+  },
+  "Delta >= 0.5*(alpha - gamma)": {
+   "count": 4,
+   "first_fail": 17
+  },
+  "Delta >= 0.5*(diam/mu) + 1": {
+   "count": 0,
+   "first_fail": null
+  },
+  "Delta >= 0.5*(gamma) - 1": {
+   "count": 1,
+   "first_fail": 18
+  },
+  "Delta >= 0.5*(n/alpha) + 1": {
+   "count": 0,
+   "first_fail": null
+  },
+  "Delta >= 2*(mu - diam) - 1": {
+   "count": 12,
+   "first_fail": 18
+  },
+  "Delta >= 2*(mu/n) + 1": {
+   "count": 0,
+   "first_fail": null
+  },
+  "Delta >= alpha/diam + 1": {
+   "count": 1,
+   "first_fail": 17
+  },
+  "Delta >= diam/mu": {
+   "count": 0,
+   "first_fail": null
+  },
+  "Delta >= gamma/mu + 1": {
+   "count": 0,
+   "first_fail": null
+  },
+  "Delta >= mu - gamma": {
+   "count": 2,
+   "first_fail": 18
+  },
+  "Delta >= n/alpha": {
+   "count": 0,
+   "first_fail": null
+  },
+  "Delta >= n/diam": {
+   "count": 1,
+   "first_fail": 17
+  },
+  "Delta >= n/gamma - 1": {
+   "count": 0,
+   "first_fail": null
+  },
+  "Delta >= sqrt(leaves)": {
+   "count": 11,
+   "first_fail": 18
+  },
+  "alpha <= n - mu": {
+   "count": 0,
+   "first_fail": null
+  },
+  "alpha >= n - mu": {
+   "count": 0,
+   "first_fail": null
+  },
+  "diam <= n - leaves + 1": {
+   "count": 0,
+   "first_fail": null
+  },
+  "diam >= 0.5*(alpha - Delta)": {
+   "count": 1,
+   "first_fail": 17
+  },
+  "diam >= 0.5*(n - leaves)": {
+   "count": 1,
+   "first_fail": 17
+  },
+  "diam >= 2*(mu - leaves)": {
+   "count": 2,
+   "first_fail": 18
+  },
+  "diam >= 2*(mu/Delta) + 1": {
+   "count": 1,
+   "first_fail": 20
+  },
+  "diam >= 2*(mu/gamma)": {
+   "count": 0,
+   "first_fail": null
+  },
+  "diam >= 2*(n/leaves) - 1": {
+   "count": 0,
+   "first_fail": null
+  },
+  "diam >= alpha - leaves + 1": {
+   "count": 1,
+   "first_fail": 19
+  },
+  "diam >= alpha/Delta + 1": {
+   "count": 1,
+   "first_fail": 17
+  },
+  "diam >= n/Delta": {
+   "count": 1,
+   "first_fail": 17
+  },
+  "diam >= sqrt(mu) + 1": {
+   "count": 1,
+   "first_fail": 20
+  },
+  "gamma <= 0.5*(leaves + mu) + 1": {
+   "count": 2,
+   "first_fail": 17
+  },
+  "gamma <= mu": {
+   "count": 0,
+   "first_fail": null
+  },
+  "gamma >= 0.5*(alpha - Delta) - 1": {
+   "count": 1,
+   "first_fail": 17
+  },
+  "gamma >= 0.5*(alpha - leaves) + 1": {
+   "count": 0,
+   "first_fail": null
+  },
+  "gamma >= 0.5*(diam - alpha) + 1": {
+   "count": 0,
+   "first_fail": null
+  },
+  "gamma >= 2*(mu - diam)": {
+   "count": 1,
+   "first_fail": 18
+  },
+  "gamma >= 2*(mu/alpha)": {
+   "count": 0,
+   "first_fail": null
+  },
+  "gamma >= 2*(mu/diam)": {
+   "count": 0,
+   "first_fail": null
+  },
+  "gamma >= alpha - leaves - 1": {
+   "count": 1,
+   "first_fail": 21
+  },
+  "gamma >= alpha/Delta": {
+   "count": 0,
+   "first_fail": null
+  },
+  "gamma >= mu - Delta": {
+   "count": 2,
+   "first_fail": 18
+  },
+  "gamma >= sqrt(mu)": {
+   "count": 0,
+   "first_fail": null
+  },
+  "lambda1 + mu >= sqrt(n - 1) + 1": {
+   "count": 1,
+   "first_fail": 18
+  },
+  "lambda1 >= sqrt(Delta)": {
+   "count": 0,
+   "first_fail": null
+  },
+  "lambda1^2 >= (2 - 2/n)^2": {
+   "count": 0,
+   "first_fail": null
+  },
+  "lambda1^2 >= (2*(n-1)/n)^2": {
+   "count": 0,
+   "first_fail": null
+  },
+  "lambda1^2 >= (n + mu)/4": {
+   "count": 1,
+   "first_fail": 10
+  },
+  "lambda1^2 >= (n - 2*mu + 2) * (sqrt(5)-1)/2": {
+   "count": 3,
+   "first_fail": 13
+  },
+  "lambda1^2 >= (n - 2*mu) + 2": {
+   "count": 1,
+   "first_fail": 3
+  },
+  "lambda1^2 >= (n - 2*mu) + sqrt(mu)": {
+   "count": 1,
+   "first_fail": 7
+  },
+  "lambda1^2 >= (n - 2*mu)*(sqrt(2)-1) + sqrt(2)": {
+   "count": 5,
+   "first_fail": 20
+  },
+  "lambda1^2 >= (n - 2*mu)*3/10 + 11/5": {
+   "count": 1,
+   "first_fail": 3
+  },
+  "lambda1^2 >= (n - 2*mu)/2 + 2": {
+   "count": 1,
+   "first_fail": 3
+  },
+  "lambda1^2 >= (n - mu)/(mu+1) + 1": {
+   "count": 0,
+   "first_fail": null
+  },
+  "lambda1^2 >= (n - mu)/3 + 3/2": {
+   "count": 1,
+   "first_fail": 3
+  },
+  "lambda1^2 >= (n - mu)^2 / n": {
+   "count": 2,
+   "first_fail": 9
+  },
+  "lambda1^2 >= (n+1)/2 - 7/10*(mu-1)": {
+   "count": 2,
+   "first_fail": 12
+  },
+  "lambda1^2 >= (n-1)/mu": {
+   "count": 0,
+   "first_fail": null
+  },
+  "lambda1^2 >= (sqrt(5)-1)/2 * (n - 2*mu) + 5/2": {
+   "count": 1,
+   "first_fail": 3
+  },
+  "lambda1^2 >= (sqrt(n) - sqrt(mu))^2": {
+   "count": 5,
+   "first_fail": 21
+  },
+  "lambda1^2 >= 1 + mu/10": {
+   "count": 0,
+   "first_fail": null
+  },
+  "lambda1^2 >= 1 + n/(mu+2)": {
+   "count": 0,
+   "first_fail": null
+  },
+  "lambda1^2 >= 2": {
+   "count": 0,
+   "first_fail": null
+  },
+  "lambda1^2 >= 2 + (2*mu - n)/10": {
+   "count": 0,
+   "first_fail": null
+  },
+  "lambda1^2 >= 2 + (2*mu - n)/5": {
+   "count": 0,
+   "first_fail": null
+  },
+  "lambda1^2 >= 2 + (mu-1)/5": {
+   "count": 1,
+   "first_fail": 22
+  },
+  "lambda1^2 >= 2 + (sqrt(mu)-1)/10": {
+   "count": 0,
+   "first_fail": null
+  },
+  "lambda1^2 >= 2 + 0.3*(n-3)/(mu+1)": {
+   "count": 0,
+   "first_fail": null
+  },
+  "lambda1^2 >= 2 + mu/n": {
+   "count": 1,
+   "first_fail": 3
+  },
+  "lambda1^2 >= 2*(n - mu)/(mu + 1)": {
+   "count": 1,
+   "first_fail": 12
+  },
+  "lambda1^2 >= 2*(n-1)/(mu+1)": {
+   "count": 1,
+   "first_fail": 8
+  },
+  "lambda1^2 >= 3*(n - mu)/(mu + 2)": {
+   "count": 1,
+   "first_fail": 9
+  },
+  "lambda1^2 >= 4*mu/(n+mu)": {
+   "count": 0,
+   "first_fail": null
+  },
+  "lambda1^2 >= 4*mu/n": {
+   "count": 0,
+   "first_fail": null
+  },
+  "lambda1^2 >= n - 2*mu": {
+   "count": 1,
+   "first_fail": 10
+  },
+  "lambda1^2 >= n - 2*mu + 1": {
+   "count": 1,
+   "first_fail": 8
+  },
+  "lambda1^2 >= sqrt(5) + (sqrt(5)-1)/2 * (n - 2*mu)": {
+   "count": 1,
+   "first_fail": 3
+  },
+  "lambda1^2 >= sqrt(n)": {
+   "count": 1,
+   "first_fail": 15
+  },
+  "leaves <= alpha": {
+   "count": 0,
+   "first_fail": null
+  },
+  "leaves <= n - diam + 1": {
+   "count": 0,
+   "first_fail": null
+  },
+  "leaves >= 0.5*(n - diam)": {
+   "count": 1,
+   "first_fail": 17
+  },
+  "leaves >= 2*(mu - diam)": {
+   "count": 1,
+   "first_fail": 18
+  },
+  "leaves >= 2*(n/diam) - 1": {
+   "count": 0,
+   "first_fail": null
+  },
+  "leaves >= Delta": {
+   "count": 0,
+   "first_fail": null
+  },
+  "leaves >= alpha - diam + 1": {
+   "count": 1,
+   "first_fail": 19
+  },
+  "leaves >= alpha - gamma - 1": {
+   "count": 1,
+   "first_fail": 21
+  },
+  "leaves >= alpha - mu + 1": {
+   "count": 0,
+   "first_fail": null
+  },
+  "mu <= n - alpha": {
+   "count": 0,
+   "first_fail": null
+  },
+  "mu >= n - alpha": {
+   "count": 0,
+   "first_fail": null
+  },
+  "wiener >= 2*(Delta*mu)": {
+   "count": 0,
+   "first_fail": null
+  },
+  "wiener >= 2*(alpha*mu)": {
+   "count": 0,
+   "first_fail": null
+  },
+  "wiener >= 2*(diam)": {
+   "count": 0,
+   "first_fail": null
+  },
+  "wiener >= Delta*alpha": {
+   "count": 0,
+   "first_fail": null
+  },
+  "wiener >= alpha*diam": {
+   "count": 0,
+   "first_fail": null
+  },
+  "wiener >= alpha*leaves": {
+   "count": 0,
+   "first_fail": null
+  },
+  "wiener >= mu + n": {
+   "count": 0,
+   "first_fail": null
+  },
+  "wiener >= mu*n + 1": {
+   "count": 0,
+   "first_fail": null
+  },
+  "wiener >= n + 1": {
+   "count": 0,
+   "first_fail": null
+  }
+ }
+}
