@@ -1,0 +1,6 @@
+holds     level 4:  46 ->  45
+holds     level 5:   0 ->   1
+refuted   level 4:  42 ->  20
+refuted   level 5:   0 ->  22
+tags: 8 known, 21 open, 1 pursue, 16 trivial
+last hash 6a1ce5c4dca07d0e

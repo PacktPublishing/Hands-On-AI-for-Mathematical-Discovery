@@ -1,0 +1,8 @@
+50 survivors; 44 follow from another survivor, 6 do not,
+lambda1^2 >= ...
+  C001 4*(1 - (3.1415926535/(2*mu+1))^2/2)^2 implies 3
+  C003 4*(n-1)^2 / n^2                      implies 6
+  C007 (n-1)/mu                             implies 30
+  C008 1 + (n-1)/(mu+1)                     implies 43
+  C045 (n-1)*(mu+1)/(n+4*mu+4)              implies 2
+  C052 (n-mu)*(mu+1)/(n+2*mu+2)             implies 3

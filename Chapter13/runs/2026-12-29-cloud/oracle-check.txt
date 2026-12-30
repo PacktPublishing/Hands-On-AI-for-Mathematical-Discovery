@@ -1,0 +1,6 @@
+n = 3..16: 32,506 trees in both, largest difference 5.8e-15
+96 distinct claims labelled:
+  18 fail at n <= 16
+  24 fail at 17 <= n <= 20
+   4 fail at 21 <= n <= 22
+  50 hold for n <= 22

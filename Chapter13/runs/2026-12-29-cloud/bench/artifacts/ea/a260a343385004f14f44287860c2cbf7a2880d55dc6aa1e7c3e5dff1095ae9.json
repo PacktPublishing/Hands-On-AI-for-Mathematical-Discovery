@@ -1,0 +1,1 @@
+{"claim": {"lhs": "lambda1^2", "rhs": "(n - 2*mu) + 2", "sense": ">="}, "cover": [0], "dominating": [0], "independent": [1, 2], "matching": [[2, 0]], "packing": [2], "parents": [-1, 0, 0], "vector": ["0x1.6a09e667f3bccp-1", "0x1.ffffffffffffcp-2", "0x1.fffffffffffffp-2"]}

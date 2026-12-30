@@ -1,0 +1,10 @@
+    noticed                        wrong  back  diff  refuted
+F1  87 disagreement                    0     0    87     0/42
+F2  70 disagreement, 70 refused        0     0    57    31/42
+F3  nothing                            0     0     8    45/42
+F4  86 disagreement                    0    86    86     0/42
+F5  8 disagreement                     0     8     8    36/42
+F6  template card for a new hash       0     0     0    42/42
+F7  22 disagreement                    0     0     0    42/42
+F8  1 alert                            0     0     0      0/2
+F9  5 alert                            0     0     0    23/42

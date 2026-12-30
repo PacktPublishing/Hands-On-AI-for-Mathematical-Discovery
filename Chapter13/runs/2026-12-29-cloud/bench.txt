@@ -1,0 +1,8 @@
+102 proposals: 88 accepted, 12 duplicate, 2 rejected
+   46 holds at level 4
+   42 refuted at level 4
+cards: 2 library, 1 survivors, 1 template
+oracle: 0 records contradicted, 42 of 43 claims
+        that fail with n <= 22 refuted
+  missed C007: leaves >= alpha - gamma - 1 (first fails at n = 21)
+72 s, last hash 9a028e8e68c5e9a8

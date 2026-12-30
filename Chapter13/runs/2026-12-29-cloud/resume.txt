@@ -1,0 +1,3 @@
+killed after 301 lines, last step: certify-census C040
+resumed: last hash 9a028e8e68c5e9a8
+reference:    hash 9a028e8e68c5e9a8, equal

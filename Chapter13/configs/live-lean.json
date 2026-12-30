@@ -1,0 +1,3 @@
+{"census": [3, 16], "search": [17, 24], "support": 10,
+ "rounds": 8, "patience": 2, "tokens": 300000,
+ "formal": true, "autonomy": 3}

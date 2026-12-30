@@ -1,0 +1,7 @@
+First package (store hashed the object before JSON wrote it):
+ledger: 496 entries, chain intact
+artifact 0e13efebac0499...a79fec992b.json was changed
+(the name is shortened here; verify.py printed all 62 characters)
+70 of 137 artifacts did not match their names: the census summaries
+count trees per n in a dict with integer keys, which JSON writes as
+strings. The store now hashes what a reader gets back.

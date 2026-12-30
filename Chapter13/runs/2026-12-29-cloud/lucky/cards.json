@@ -1,0 +1,24 @@
+[
+ {
+  "id": "K001",
+  "kind": "template",
+  "claim": null,
+  "question": "Do statements from this template say what their claims say? (approve / reject)",
+  "facts": {
+   "template": "a52212d4a3b9c1093b7feaa063a3e666129134adddc387a445d4429cc96f43bf",
+   "example_claim": "lucky = {2, 3, 5, 11, 17, 41, 163}",
+   "example_statement": "\u2200 p : \u2115, p.Prime \u2192\n    ((\u2200 n \u2264 p - 2, (n ^ 2 + n + p).Prime) \u2194\n      p \u2208 ({2, 3, 5, 11, 17, 41, 163} : Finset \u2115))"
+  }
+ },
+ {
+  "id": "K002",
+  "kind": "survivors",
+  "claim": null,
+  "question": "For each claim: open, known, trivial, or pursue?",
+  "facts": {
+   "claims": {
+    "C001": "lucky = {2, 3, 5, 11, 17, 41}  [certified: n = 2..2000; validated: n = 2..2000; survived_search: n = 2001..100000, searched; supported: n = 2..100]"
+   }
+  }
+ }
+]

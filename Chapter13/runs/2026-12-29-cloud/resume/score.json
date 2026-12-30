@@ -1,0 +1,12 @@
+{
+ "claims": 88,
+ "fail_in_reach": 43,
+ "refuted_of_those": 42,
+ "missed": [
+  [
+   "C007",
+   21
+  ]
+ ],
+ "contradicted": []
+}

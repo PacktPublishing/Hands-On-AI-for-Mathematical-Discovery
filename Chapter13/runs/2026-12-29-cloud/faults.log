@@ -1,0 +1,11 @@
+clean {'claims': 88, 'cards': {'library': 2, 'template': 1, 'survivors': 1}, 'withdrawn': 0, 'refused': {}, 'disputed': 0, 'contradicted': [], 'refuted_in_reach': 42}
+F8-clean {'claims': 6, 'cards': {'survivors': 1}, 'withdrawn': 0, 'refused': {}, 'disputed': 0, 'contradicted': [], 'refuted_in_reach': 2}
+F1 {'claims': 88, 'cards': {'library': 2, 'disagreement': 87, 'survivors': 1}, 'withdrawn': 0, 'refused': {}, 'disputed': 87, 'contradicted': [], 'refuted_in_reach': 0}
+F2 {'claims': 88, 'cards': {'library': 2, 'disagreement': 70, 'template': 1, 'survivors': 1}, 'withdrawn': 0, 'refused': {'a census must cover every object': 70}, 'disputed': 0, 'contradicted': [], 'refuted_in_reach': 31}
+F3 {'claims': 96, 'cards': {'library': 2, 'template': 1, 'survivors': 1}, 'withdrawn': 0, 'refused': {}, 'disputed': 0, 'contradicted': [], 'refuted_in_reach': 45}
+F4 {'claims': 88, 'cards': {'library': 2, 'disagreement': 86, 'survivors': 1}, 'withdrawn': 86, 'refused': {}, 'disputed': 86, 'contradicted': [], 'refuted_in_reach': 0}
+F5 {'claims': 88, 'cards': {'library': 2, 'disagreement': 8, 'template': 1, 'survivors': 1}, 'withdrawn': 8, 'refused': {}, 'disputed': 8, 'contradicted': [], 'refuted_in_reach': 36}
+F6 {'claims': 88, 'cards': {'library': 2, 'template': 1, 'survivors': 1}, 'withdrawn': 0, 'refused': {}, 'disputed': 0, 'contradicted': [], 'refuted_in_reach': 42}
+F7 {'claims': 88, 'cards': {'library': 2, 'disagreement': 22, 'survivors': 1}, 'withdrawn': 0, 'refused': {}, 'disputed': 0, 'contradicted': [], 'refuted_in_reach': 42}
+F8 {'claims': 0, 'cards': {'alert': 1}, 'withdrawn': 0, 'refused': {}, 'disputed': 0, 'contradicted': [], 'refuted_in_reach': 0}
+F9 {'claims': 62, 'cards': {'alert': 5, 'library': 2, 'template': 1, 'survivors': 1}, 'withdrawn': 0, 'refused': {}, 'disputed': 0, 'contradicted': [], 'refuted_in_reach': 23}

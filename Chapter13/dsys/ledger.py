@@ -21,12 +21,16 @@ class Store:
         return self.root / h[:2] / f"{h[2:]}.json"
 
     def put(self, obj):
-        h = digest(obj)
+        """Store obj; its name is the hash of what a reader will
+        get back, so JSON's changes (tuples become lists, integer
+        keys become strings) are hashed too."""
+        text = json.dumps(obj, sort_keys=True)
+        h = digest(json.loads(text))
         p = self.path(h)
         if not p.exists():  # same content, same name: write once
             p.parent.mkdir(parents=True, exist_ok=True)
             tmp = p.with_suffix(".part")
-            tmp.write_text(json.dumps(obj, sort_keys=True))
+            tmp.write_text(text)
             tmp.replace(p)
         return h
 

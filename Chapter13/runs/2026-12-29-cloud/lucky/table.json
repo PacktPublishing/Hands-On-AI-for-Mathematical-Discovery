@@ -1,0 +1,44 @@
+[
+ {
+  "id": "C001",
+  "claim": "lucky = {2, 3, 5, 11, 17, 41}",
+  "source": "Euler 1772, as told",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 2..2000; validated: n = 2..2000; survived_search: n = 2001..100000, searched; supported: n = 2..100",
+  "pending": 0,
+  "tags": [
+   "known"
+  ]
+ },
+ {
+  "id": "C002",
+  "claim": "lucky = {2, 3, 5, 11, 17, 41, 163}",
+  "source": "Heegner's 163 added",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 163; certified: counterexample of size 163; validated: counterexample of size 163",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C003",
+  "claim": "lucky = {3, 5, 11, 17, 41}",
+  "source": "a list that starts at 3",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 2; certified: counterexample of size 2; validated: counterexample of size 2",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C004",
+  "claim": "lucky = {2, 3, 5, 11, 17}",
+  "source": "a list that stops at 17",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 41; certified: counterexample of size 41; validated: counterexample of size 41",
+  "pending": 0,
+  "tags": []
+ }
+]

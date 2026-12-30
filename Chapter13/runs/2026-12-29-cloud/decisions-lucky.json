@@ -1,0 +1,12 @@
+[
+ {
+  "card": "K001",
+  "decision": "approve"
+ },
+ {
+  "card": "K002",
+  "decision": {
+   "C001": "known"
+  }
+ }
+]

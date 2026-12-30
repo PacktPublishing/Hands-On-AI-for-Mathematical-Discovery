@@ -1,0 +1,1 @@
+{"by_intervals": 32505, "claim": "diam >= 2*(mu - leaves)", "complete": true, "exactly": 1, "fails": 0, "first_fail": null, "trees": {"3": 1, "4": 2, "5": 3, "6": 6, "7": 11, "8": 23, "9": 47, "10": 106, "11": 235, "12": 551, "13": 1301, "14": 3159, "15": 7741, "16": 19320}, "undecided": 0}

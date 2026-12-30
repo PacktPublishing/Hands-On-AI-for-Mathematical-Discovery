@@ -144,14 +144,16 @@ class Orchestrator:
             self.escalate("alert", None, round=r, alert=a)
 
     def review(self, r):
+        t0 = time.perf_counter()
         text, source = self.queue[0]
         verdict, key, c, lib = self.critic.review(text, source)
         cid = (f"C{len(self.claims) + 1:03d}"
                if verdict == "accepted" else None)
         of = (self.critic.keys.get(key) if verdict == "duplicate"
               else None)
-        self.do("review", "critic", cid, round=r, text=text,
-                source=source, verdict=verdict, key=key, of=of)
+        self.do("review", "critic", cid, time.perf_counter() - t0,
+                round=r, text=text, source=source, verdict=verdict,
+                key=key, of=of)
         if lib:
             ref = self.store.put({"statement": lib[0],
                                   "result": lib[1]})
@@ -404,10 +406,10 @@ def scope(k):
                 HOLDS if verdict == HOLDS else FAILS):
             continue
         s = e.scope
-        if isinstance(s.get("witness"), list):
-            text = f"tree with n = {s['n']}"
-        elif "ref" in s:
+        if "ref" in s:
             text = s["ref"]
+        elif "witness" in s:
+            text = f"counterexample of size {s['n']}"
         else:
             text = (f"n = {s['n'][0]}..{s['n'][1]}"
                     + ("" if s.get("all") else ", searched"))

@@ -1,0 +1,10 @@
+round 1:  6 proposed,  4,244 tokens,  5 new survivors
+round 2:  8 proposed,  4,175 tokens,  2 new survivors
+round 3: 10 proposed,  2,472 tokens,  3 new survivors
+round 4: 10 proposed,  3,236 tokens,  9 new survivors
+round 5: 10 proposed,  2,140 tokens,  6 new survivors
+round 6: 10 proposed,  3,257 tokens,  9 new survivors
+round 7:  9 proposed,  2,834 tokens,  8 new survivors
+round 8: 10 proposed,  2,630 tokens,  8 new survivors
+stopped: round budget
+70 claims; 50 holds, 20 refuted

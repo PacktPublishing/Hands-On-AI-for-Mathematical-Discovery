@@ -1,0 +1,5 @@
+holds     level 4:  50 ->  50
+refuted   level 4:  20 ->   2
+refuted   level 5:   0 ->  18
+tags: 
+last hash d5ea154c2c7819f9

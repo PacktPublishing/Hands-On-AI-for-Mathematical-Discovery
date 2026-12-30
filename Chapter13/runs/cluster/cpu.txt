@@ -1,0 +1,1 @@
+Model name:                              AMD EPYC 9554 64-Core Processor

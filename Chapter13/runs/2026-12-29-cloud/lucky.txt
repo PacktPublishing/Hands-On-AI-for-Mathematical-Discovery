@@ -1,0 +1,5 @@
+lucky = {2, 3, 5, 11, 17, 41}        holds   4  p = 2..2000
+lucky = {2, 3, 5, 11, 17, 41, 163}   refuted 4  p = 163
+lucky = {3, 5, 11, 17, 41}           refuted 4  p = 2
+lucky = {2, 3, 5, 11, 17}            refuted 4  p = 41
+cards: 1 survivors, 1 template

@@ -1,0 +1,65 @@
+[
+ {
+  "card": "K001",
+  "decision": "holds"
+ },
+ {
+  "card": "K002",
+  "decision": "fails"
+ },
+ {
+  "card": "K003",
+  "decision": "approve"
+ },
+ {
+  "card": "K004",
+  "decision": {
+   "C001": "trivial",
+   "C002": "known",
+   "C003": "open",
+   "C004": "known",
+   "C005": "open",
+   "C007": "open",
+   "C010": "known",
+   "C013": "trivial",
+   "C014": "trivial",
+   "C015": "trivial",
+   "C016": "trivial",
+   "C017": "trivial",
+   "C019": "trivial",
+   "C026": "open",
+   "C027": "open",
+   "C033": "known",
+   "C034": "known",
+   "C035": "known",
+   "C037": "open",
+   "C038": "open",
+   "C039": "open",
+   "C040": "open",
+   "C042": "open",
+   "C043": "open",
+   "C045": "known",
+   "C046": "open",
+   "C047": "open",
+   "C048": "trivial",
+   "C049": "trivial",
+   "C050": "trivial",
+   "C051": "trivial",
+   "C052": "open",
+   "C053": "open",
+   "C054": "open",
+   "C056": "known",
+   "C057": "open",
+   "C058": "open",
+   "C059": "trivial",
+   "C076": "trivial",
+   "C079": "trivial",
+   "C081": "pursue",
+   "C083": "trivial",
+   "C084": "open",
+   "C085": "trivial",
+   "C086": "open",
+   "C087": "open"
+  }
+ }
+]

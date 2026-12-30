@@ -1,0 +1,10 @@
+ledger: 500 entries, chain intact
+artifacts: 137, every one matches its name
+counterexamples: 42 of 42 certificates confirmed by the checker
+Lean: 22 of 22 proofs checked again
+census: 70 certified censuses, to be checked by
+        recomputing them; a file cannot prove them
+decision: K001 library -> holds by Eldar Sultanow
+decision: K002 library -> fails by Eldar Sultanow
+decision: K003 template -> approve by Eldar Sultanow
+decision: K004 survivors -> 46 tags by Eldar Sultanow

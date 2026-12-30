@@ -1,0 +1,974 @@
+[
+ {
+  "id": "C001",
+  "claim": "leaves <= n - diam + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C002",
+  "claim": "leaves <= alpha",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "known"
+  ]
+ },
+ {
+  "id": "C003",
+  "claim": "leaves >= alpha - mu + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C004",
+  "claim": "leaves >= Delta",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "known"
+  ]
+ },
+ {
+  "id": "C005",
+  "claim": "leaves >= 2*(n/diam) - 1",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C006",
+  "claim": "leaves >= 0.5*(n - diam)",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 17; validated: counterexample of size 17",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C007",
+  "claim": "leaves >= alpha - gamma - 1",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C008",
+  "claim": "leaves >= 2*(mu - diam)",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 18; validated: counterexample of size 18",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C009",
+  "claim": "leaves >= alpha - diam + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 19; validated: counterexample of size 19",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C010",
+  "claim": "Delta >= n/gamma - 1",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "known"
+  ]
+ },
+ {
+  "id": "C011",
+  "claim": "Delta >= 0.5*(alpha - gamma)",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 17; validated: counterexample of size 17",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C012",
+  "claim": "Delta >= mu - gamma",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 20; validated: counterexample of size 20",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C013",
+  "claim": "Delta >= n/alpha",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C014",
+  "claim": "Delta >= diam/mu",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C015",
+  "claim": "Delta >= 2*(mu/n) + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C016",
+  "claim": "Delta >= 0.5*(n/alpha) + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C017",
+  "claim": "Delta >= 0.5*(diam/mu) + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C018",
+  "claim": "Delta >= sqrt(leaves)",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 18; validated: counterexample of size 18",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C019",
+  "claim": "Delta >= gamma/mu + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C020",
+  "claim": "Delta >= alpha/diam + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 17; validated: counterexample of size 17",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C021",
+  "claim": "Delta >= 0.5*(gamma) - 1",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 18; validated: counterexample of size 18",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C022",
+  "claim": "Delta >= 2*(mu - diam) - 1",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 18; validated: counterexample of size 18",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C023",
+  "claim": "Delta >= n/diam",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 17; validated: counterexample of size 17",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C024",
+  "claim": "diam >= alpha/Delta + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 17; validated: counterexample of size 17",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C025",
+  "claim": "diam >= sqrt(mu) + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 20; validated: counterexample of size 20",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C026",
+  "claim": "diam >= 2*(mu/gamma)",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C027",
+  "claim": "diam >= 2*(n/leaves) - 1",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C028",
+  "claim": "diam >= 0.5*(n - leaves)",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 17; validated: counterexample of size 17",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C029",
+  "claim": "diam >= 0.5*(alpha - Delta)",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 17; validated: counterexample of size 17",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C030",
+  "claim": "diam >= 2*(mu/Delta) + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 21; validated: counterexample of size 21",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C031",
+  "claim": "diam >= n/Delta",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 17; validated: counterexample of size 17",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C032",
+  "claim": "diam >= 2*(mu - leaves)",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 18; validated: counterexample of size 18",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C033",
+  "claim": "mu <= n - alpha",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "known"
+  ]
+ },
+ {
+  "id": "C034",
+  "claim": "mu >= n - alpha",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "known"
+  ]
+ },
+ {
+  "id": "C035",
+  "claim": "gamma <= mu",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "known"
+  ]
+ },
+ {
+  "id": "C036",
+  "claim": "gamma <= 0.5*(leaves + mu) + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 17; validated: counterexample of size 17",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C037",
+  "claim": "gamma >= sqrt(mu)",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C038",
+  "claim": "gamma >= 2*(mu/diam)",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C039",
+  "claim": "gamma >= alpha/Delta",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C040",
+  "claim": "gamma >= 0.5*(alpha - leaves) + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C041",
+  "claim": "gamma >= 0.5*(alpha - Delta) - 1",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 17; validated: counterexample of size 17",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C042",
+  "claim": "gamma >= 2*(mu/alpha)",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C043",
+  "claim": "gamma >= 0.5*(diam - alpha) + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C044",
+  "claim": "gamma >= 2*(mu - diam)",
+  "source": "Chapter 7 miner",
+  "verdict": "refuted",
+  "level": 4,
+  "scope": "certified: counterexample of size 18; validated: counterexample of size 18",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C045",
+  "claim": "lambda1 >= sqrt(Delta)",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 5,
+  "scope": "formally_verified: Chapter 10, Discovery/Eigenvalue.lean, sqrt_degree_le; certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "known"
+  ]
+ },
+ {
+  "id": "C046",
+  "claim": "wiener >= Delta*alpha",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C047",
+  "claim": "wiener >= alpha*leaves",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C048",
+  "claim": "wiener >= n + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C049",
+  "claim": "wiener >= mu + n",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C050",
+  "claim": "wiener >= 2*(diam)",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C051",
+  "claim": "wiener >= mu*n + 1",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C052",
+  "claim": "wiener >= alpha*diam",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C053",
+  "claim": "wiener >= 2*(Delta*mu)",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C054",
+  "claim": "wiener >= 2*(alpha*mu)",
+  "source": "Chapter 7 miner",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C055",
+  "claim": "lambda1 + mu >= sqrt(n - 1) + 1",
+  "source": "Aouchiche and Hansen 2010",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: Chapter 10, Discovery/Refutation.lean, not_conjecture; formally_verified: counterexample of size 18; certified: counterexample of size 18; validated: counterexample of size 18",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C056",
+  "claim": "lambda1^2 >= (2*(n-1)/n)^2",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "known"
+  ]
+ },
+ {
+  "id": "C057",
+  "claim": "lambda1^2 >= 1 + n/(mu+2)",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C058",
+  "claim": "lambda1^2 >= (n - mu)/(mu+1) + 1",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C059",
+  "claim": "lambda1^2 >= 2",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C060",
+  "claim": "lambda1^2 >= (n - 2*mu) + 2",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 3; certified: counterexample of size 3; validated: counterexample of size 3",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C061",
+  "claim": "lambda1^2 >= (sqrt(n) - sqrt(mu))^2",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 21; certified: counterexample of size 21; validated: counterexample of size 21",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C062",
+  "claim": "lambda1^2 >= sqrt(5) + (sqrt(5)-1)/2 * (n - 2*mu)",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 3; certified: counterexample of size 3; validated: counterexample of size 3",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C063",
+  "claim": "lambda1^2 >= (n+1)/2 - 7/10*(mu-1)",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 12; certified: counterexample of size 12; validated: counterexample of size 12",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C064",
+  "claim": "lambda1^2 >= (sqrt(5)-1)/2 * (n - 2*mu) + 5/2",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 3; certified: counterexample of size 3; validated: counterexample of size 3",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C065",
+  "claim": "lambda1^2 >= (n - mu)/3 + 3/2",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 3; certified: counterexample of size 3; validated: counterexample of size 3",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C066",
+  "claim": "lambda1^2 >= (n - 2*mu)*3/10 + 11/5",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 3; certified: counterexample of size 3; validated: counterexample of size 3",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C067",
+  "claim": "lambda1^2 >= (n + mu)/4",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 10; certified: counterexample of size 10; validated: counterexample of size 10",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C068",
+  "claim": "lambda1^2 >= (n - 2*mu + 2) * (sqrt(5)-1)/2",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 13; certified: counterexample of size 13; validated: counterexample of size 13",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C069",
+  "claim": "lambda1^2 >= (n - 2*mu)/2 + 2",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 3; certified: counterexample of size 3; validated: counterexample of size 3",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C070",
+  "claim": "lambda1^2 >= (n - 2*mu)*(sqrt(2)-1) + sqrt(2)",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 20; certified: counterexample of size 20; validated: counterexample of size 20",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C071",
+  "claim": "lambda1^2 >= n - 2*mu + 1",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 8; certified: counterexample of size 8; validated: counterexample of size 8",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C072",
+  "claim": "lambda1^2 >= (n - mu)^2 / n",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 9; certified: counterexample of size 9; validated: counterexample of size 9",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C073",
+  "claim": "lambda1^2 >= 2*(n - mu)/(mu + 1)",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 12; certified: counterexample of size 12; validated: counterexample of size 12",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C074",
+  "claim": "lambda1^2 >= (n - 2*mu) + sqrt(mu)",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 7; certified: counterexample of size 7; validated: counterexample of size 7",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C075",
+  "claim": "lambda1^2 >= 3*(n - mu)/(mu + 2)",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 9; certified: counterexample of size 9; validated: counterexample of size 9",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C076",
+  "claim": "lambda1^2 >= 4*mu/n",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C077",
+  "claim": "lambda1^2 >= n - 2*mu",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 10; certified: counterexample of size 10; validated: counterexample of size 10",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C078",
+  "claim": "lambda1^2 >= sqrt(n)",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 15; certified: counterexample of size 15; validated: counterexample of size 15",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C079",
+  "claim": "lambda1^2 >= 4*mu/(n+mu)",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C080",
+  "claim": "lambda1^2 >= 2*(n-1)/(mu+1)",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 8; certified: counterexample of size 8; validated: counterexample of size 8",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C081",
+  "claim": "lambda1^2 >= (n-1)/mu",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "pursue"
+  ]
+ },
+ {
+  "id": "C082",
+  "claim": "lambda1^2 >= 2 + (mu-1)/5",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 22; certified: counterexample of size 22; validated: counterexample of size 22",
+  "pending": 0,
+  "tags": []
+ },
+ {
+  "id": "C083",
+  "claim": "lambda1^2 >= 2 + (2*mu - n)/5",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C084",
+  "claim": "lambda1^2 >= 2 + (sqrt(mu)-1)/10",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C085",
+  "claim": "lambda1^2 >= 2 + (2*mu - n)/10",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "trivial"
+  ]
+ },
+ {
+  "id": "C086",
+  "claim": "lambda1^2 >= 1 + mu/10",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C087",
+  "claim": "lambda1^2 >= 2 + 0.3*(n-3)/(mu+1)",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "holds",
+  "level": 4,
+  "scope": "certified: n = 3..16; validated: n = 3..16; survived_search: n = 17..24, searched; supported: n = 3..10",
+  "pending": 0,
+  "tags": [
+   "open"
+  ]
+ },
+ {
+  "id": "C088",
+  "claim": "lambda1^2 >= 2 + mu/n",
+  "source": "openai/gpt-oss-120b",
+  "verdict": "refuted",
+  "level": 5,
+  "scope": "formally_verified: counterexample of size 3; certified: counterexample of size 3; validated: counterexample of size 3",
+  "pending": 0,
+  "tags": []
+ }
+]

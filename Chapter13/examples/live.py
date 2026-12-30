@@ -31,8 +31,9 @@ o = system(args.root, config="configs/live.json", formal=False)
 o.gen = Model(complete, lambda fb: llm_prompt(o.p.table, fb, 16),
               BoundReader(bounds, args.model))
 rows = o.run(model=args.model, params=PARAMS)
-rounds = [e["out"] for e in o.ledger.entries if e["step"] == "round"]
-gens = [e for e in o.ledger.entries if e["step"] == "generate"]
+steps = o.ledger.entries
+rounds = [e["out"] for e in steps if e["step"] == "round"]
+gens = [e for e in steps if e["step"] == "generate"]
 for e, r in zip(gens, rounds):
     out = e["out"]
     print(f"round {out['round']}: {len(out['proposals']):2d} "

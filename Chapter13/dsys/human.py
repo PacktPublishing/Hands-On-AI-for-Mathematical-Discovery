@@ -2,6 +2,7 @@
 the evidence is; a decision is a ledger entry like any other."""
 
 import json
+import textwrap
 from pathlib import Path
 
 QUESTIONS = {
@@ -32,10 +33,12 @@ def export(cards, decided, path):
     for k in todo:
         about = f", claim {k['claim']}" if k["claim"] else ""
         lines.append(f"## {k['id']}: {k['kind']}{about}")
-        lines.append(f"\n{k['question']}\n")
+        lines.append("\n" + textwrap.fill(k["question"], 68) + "\n")
         for name, value in k["facts"].items():
             if isinstance(value, str) and "\n" in value:
                 lines.append(f"{name}:\n\n```\n{value}\n```\n")
+            elif len(f"- {name}: {value}") > 68:
+                lines.append(f"- {name}:\n  {value}")
             else:
                 lines.append(f"- {name}: {value}")
         lines.append("")

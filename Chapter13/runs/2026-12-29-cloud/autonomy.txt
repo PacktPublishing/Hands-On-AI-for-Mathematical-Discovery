@@ -1,0 +1,6 @@
+level 1: 249 cards, 74 of 88 claims with a verdict
+         2 library, 224 promotion, 22 statement, 1 survivors
+level 2:  25 cards, 88 of 88 claims with a verdict
+         2 library, 22 statement, 1 survivors
+level 3:   4 cards, 88 of 88 claims with a verdict
+         2 library, 1 survivors, 1 template

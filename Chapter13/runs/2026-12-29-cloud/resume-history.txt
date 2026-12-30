@@ -1,0 +1,14 @@
+First attempt (search recorded the number of NEW trees evaluated):
+killed after 301 lines, last step: certify-census C040
+resumed: last hash bcd64120153d94c9, reference 1d62ecf17e0934ae: DIFFERENT
+first difference: line 301, search C040, evaluated 67 vs 2412
+
+Second attempt (search records candidates looked at):
+killed after 301 lines, last step: certify-census C040
+resumed: last hash 4444b85e9fe7cdf3, reference d076de69992ac2af: DIFFERENT
+first difference: line 380, search C058, candidates 3573 vs 3569
+(lambda_1 in floating point depended on which isomorphic copy of a
+tree the memo had seen first; ties in the beam then broke differently)
+
+Third attempt (memo computes invariants on the canonical labelling):
+see resume.txt

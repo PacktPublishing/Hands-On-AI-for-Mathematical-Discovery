@@ -1,0 +1,5 @@
+holds     level 4:   1 ->   1
+refuted   level 4:   3 ->   0
+refuted   level 5:   0 ->   3
+tags: 1 known
+last hash 582a1e6753086fe8

@@ -1,0 +1,15 @@
+step             entries  seconds  share
+formal                42     52.9  73.7%
+certify-census        70     10.6  14.8%
+search                70      7.3  10.2%
+review               102      0.7   1.0%
+census                74      0.2   0.2%
+support               88      0.1   0.1%
+certify-witness       42      0.0   0.1%
+start                  1      0.0   0.0%
+generate               1      0.0   0.0%
+escalate               4      0.0   0.0%
+round                  1      0.0   0.0%
+stop                   1      0.0   0.0%
+trees: 2,422,956 in censuses, 163,167 candidates in searches
+evidence refused by a gate: 0; cards: 4

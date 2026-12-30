@@ -1,0 +1,3287 @@
+{
+ "F1": {
+  "cards": {
+   "disagreement": 87,
+   "library": 2,
+   "survivors": 1
+  },
+  "claims": 88,
+  "contradicted": [],
+  "disputed": 87,
+  "refused": {},
+  "refuted_in_reach": 0,
+  "table": {
+   "Delta >= 0.5*(alpha - gamma)": [
+    "disputed",
+    0
+   ],
+   "Delta >= 0.5*(diam/mu) + 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= 0.5*(gamma) - 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= 0.5*(n/alpha) + 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= 2*(mu - diam) - 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= 2*(mu/n) + 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= alpha/diam + 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= diam/mu": [
+    "disputed",
+    0
+   ],
+   "Delta >= gamma/mu + 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= mu - gamma": [
+    "disputed",
+    0
+   ],
+   "Delta >= n/alpha": [
+    "disputed",
+    0
+   ],
+   "Delta >= n/diam": [
+    "disputed",
+    0
+   ],
+   "Delta >= n/gamma - 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= sqrt(leaves)": [
+    "disputed",
+    0
+   ],
+   "diam >= 0.5*(alpha - Delta)": [
+    "disputed",
+    0
+   ],
+   "diam >= 0.5*(n - leaves)": [
+    "disputed",
+    0
+   ],
+   "diam >= 2*(mu - leaves)": [
+    "disputed",
+    0
+   ],
+   "diam >= 2*(mu/Delta) + 1": [
+    "disputed",
+    0
+   ],
+   "diam >= 2*(mu/gamma)": [
+    "disputed",
+    0
+   ],
+   "diam >= 2*(n/leaves) - 1": [
+    "disputed",
+    0
+   ],
+   "diam >= alpha/Delta + 1": [
+    "disputed",
+    0
+   ],
+   "diam >= n/Delta": [
+    "disputed",
+    0
+   ],
+   "diam >= sqrt(mu) + 1": [
+    "disputed",
+    0
+   ],
+   "gamma <= 0.5*(leaves + mu) + 1": [
+    "disputed",
+    0
+   ],
+   "gamma <= mu": [
+    "disputed",
+    0
+   ],
+   "gamma >= 0.5*(alpha - Delta) - 1": [
+    "disputed",
+    0
+   ],
+   "gamma >= 0.5*(alpha - leaves) + 1": [
+    "disputed",
+    0
+   ],
+   "gamma >= 0.5*(diam - alpha) + 1": [
+    "disputed",
+    0
+   ],
+   "gamma >= 2*(mu - diam)": [
+    "disputed",
+    0
+   ],
+   "gamma >= 2*(mu/alpha)": [
+    "disputed",
+    0
+   ],
+   "gamma >= 2*(mu/diam)": [
+    "disputed",
+    0
+   ],
+   "gamma >= alpha/Delta": [
+    "disputed",
+    0
+   ],
+   "gamma >= sqrt(mu)": [
+    "disputed",
+    0
+   ],
+   "lambda1 + mu >= sqrt(n - 1) + 1": [
+    "disputed",
+    0
+   ],
+   "lambda1 >= sqrt(Delta)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (2*(n-1)/n)^2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n + mu)/4": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - 2*mu + 2) * (sqrt(5)-1)/2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - 2*mu) + 2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - 2*mu) + sqrt(mu)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - 2*mu)*(sqrt(2)-1) + sqrt(2)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - 2*mu)*3/10 + 11/5": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - 2*mu)/2 + 2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - mu)/(mu+1) + 1": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - mu)/3 + 3/2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - mu)^2 / n": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n+1)/2 - 7/10*(mu-1)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n-1)/mu": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (sqrt(5)-1)/2 * (n - 2*mu) + 5/2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (sqrt(n) - sqrt(mu))^2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 1 + mu/10": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 1 + n/(mu+2)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/10": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/5": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2 + (mu-1)/5": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2 + (sqrt(mu)-1)/10": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2 + 0.3*(n-3)/(mu+1)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2 + mu/n": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2*(n - mu)/(mu + 1)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2*(n-1)/(mu+1)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 3*(n - mu)/(mu + 2)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 4*mu/(n+mu)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 4*mu/n": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= n - 2*mu": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= n - 2*mu + 1": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= sqrt(5) + (sqrt(5)-1)/2 * (n - 2*mu)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= sqrt(n)": [
+    "disputed",
+    0
+   ],
+   "leaves <= alpha": [
+    "disputed",
+    0
+   ],
+   "leaves <= n - diam + 1": [
+    "holds",
+    4
+   ],
+   "leaves >= 0.5*(n - diam)": [
+    "disputed",
+    0
+   ],
+   "leaves >= 2*(mu - diam)": [
+    "disputed",
+    0
+   ],
+   "leaves >= 2*(n/diam) - 1": [
+    "disputed",
+    0
+   ],
+   "leaves >= Delta": [
+    "disputed",
+    0
+   ],
+   "leaves >= alpha - diam + 1": [
+    "disputed",
+    0
+   ],
+   "leaves >= alpha - gamma - 1": [
+    "disputed",
+    0
+   ],
+   "leaves >= alpha - mu + 1": [
+    "disputed",
+    0
+   ],
+   "mu <= n - alpha": [
+    "disputed",
+    0
+   ],
+   "mu >= n - alpha": [
+    "disputed",
+    0
+   ],
+   "wiener >= 2*(Delta*mu)": [
+    "disputed",
+    0
+   ],
+   "wiener >= 2*(alpha*mu)": [
+    "disputed",
+    0
+   ],
+   "wiener >= 2*(diam)": [
+    "disputed",
+    0
+   ],
+   "wiener >= Delta*alpha": [
+    "disputed",
+    0
+   ],
+   "wiener >= alpha*diam": [
+    "disputed",
+    0
+   ],
+   "wiener >= alpha*leaves": [
+    "disputed",
+    0
+   ],
+   "wiener >= mu + n": [
+    "disputed",
+    0
+   ],
+   "wiener >= mu*n + 1": [
+    "disputed",
+    0
+   ],
+   "wiener >= n + 1": [
+    "disputed",
+    0
+   ]
+  },
+  "withdrawn": 0
+ },
+ "F2": {
+  "cards": {
+   "disagreement": 70,
+   "library": 2,
+   "survivors": 1,
+   "template": 1
+  },
+  "claims": 88,
+  "contradicted": [],
+  "disputed": 0,
+  "refused": {
+   "a census must cover every object": 70
+  },
+  "refuted_in_reach": 31,
+  "table": {
+   "Delta >= 0.5*(alpha - gamma)": [
+    "refuted",
+    4
+   ],
+   "Delta >= 0.5*(diam/mu) + 1": [
+    "holds",
+    3
+   ],
+   "Delta >= 0.5*(gamma) - 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= 0.5*(n/alpha) + 1": [
+    "holds",
+    3
+   ],
+   "Delta >= 2*(mu - diam) - 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= 2*(mu/n) + 1": [
+    "holds",
+    3
+   ],
+   "Delta >= alpha/diam + 1": [
+    "holds",
+    3
+   ],
+   "Delta >= diam/mu": [
+    "holds",
+    3
+   ],
+   "Delta >= gamma/mu + 1": [
+    "holds",
+    3
+   ],
+   "Delta >= mu - gamma": [
+    "holds",
+    3
+   ],
+   "Delta >= n/alpha": [
+    "holds",
+    3
+   ],
+   "Delta >= n/diam": [
+    "holds",
+    3
+   ],
+   "Delta >= n/gamma - 1": [
+    "holds",
+    3
+   ],
+   "Delta >= sqrt(leaves)": [
+    "holds",
+    3
+   ],
+   "diam >= 0.5*(alpha - Delta)": [
+    "refuted",
+    4
+   ],
+   "diam >= 0.5*(n - leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu - leaves)": [
+    "holds",
+    3
+   ],
+   "diam >= 2*(mu/Delta) + 1": [
+    "holds",
+    3
+   ],
+   "diam >= 2*(mu/gamma)": [
+    "holds",
+    3
+   ],
+   "diam >= 2*(n/leaves) - 1": [
+    "holds",
+    3
+   ],
+   "diam >= alpha/Delta + 1": [
+    "holds",
+    3
+   ],
+   "diam >= n/Delta": [
+    "holds",
+    3
+   ],
+   "diam >= sqrt(mu) + 1": [
+    "refuted",
+    4
+   ],
+   "gamma <= 0.5*(leaves + mu) + 1": [
+    "holds",
+    3
+   ],
+   "gamma <= mu": [
+    "holds",
+    3
+   ],
+   "gamma >= 0.5*(alpha - Delta) - 1": [
+    "refuted",
+    4
+   ],
+   "gamma >= 0.5*(alpha - leaves) + 1": [
+    "holds",
+    3
+   ],
+   "gamma >= 0.5*(diam - alpha) + 1": [
+    "holds",
+    3
+   ],
+   "gamma >= 2*(mu - diam)": [
+    "refuted",
+    4
+   ],
+   "gamma >= 2*(mu/alpha)": [
+    "holds",
+    3
+   ],
+   "gamma >= 2*(mu/diam)": [
+    "holds",
+    3
+   ],
+   "gamma >= alpha/Delta": [
+    "holds",
+    3
+   ],
+   "gamma >= sqrt(mu)": [
+    "holds",
+    3
+   ],
+   "lambda1 + mu >= sqrt(n - 1) + 1": [
+    "refuted",
+    4
+   ],
+   "lambda1 >= sqrt(Delta)": [
+    "holds",
+    3
+   ],
+   "lambda1^2 >= (2*(n-1)/n)^2": [
+    "holds",
+    3
+   ],
+   "lambda1^2 >= (n + mu)/4": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu + 2) * (sqrt(5)-1)/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu) + 2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu) + sqrt(mu)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)*(sqrt(2)-1) + sqrt(2)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)*3/10 + 11/5": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)/2 + 2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - mu)/(mu+1) + 1": [
+    "holds",
+    3
+   ],
+   "lambda1^2 >= (n - mu)/3 + 3/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - mu)^2 / n": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n+1)/2 - 7/10*(mu-1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n-1)/mu": [
+    "holds",
+    3
+   ],
+   "lambda1^2 >= (sqrt(5)-1)/2 * (n - 2*mu) + 5/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (sqrt(n) - sqrt(mu))^2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 1 + mu/10": [
+    "holds",
+    3
+   ],
+   "lambda1^2 >= 1 + n/(mu+2)": [
+    "holds",
+    3
+   ],
+   "lambda1^2 >= 2": [
+    "holds",
+    3
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/10": [
+    "holds",
+    3
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/5": [
+    "holds",
+    3
+   ],
+   "lambda1^2 >= 2 + (mu-1)/5": [
+    "holds",
+    3
+   ],
+   "lambda1^2 >= 2 + (sqrt(mu)-1)/10": [
+    "holds",
+    3
+   ],
+   "lambda1^2 >= 2 + 0.3*(n-3)/(mu+1)": [
+    "holds",
+    3
+   ],
+   "lambda1^2 >= 2 + mu/n": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2*(n - mu)/(mu + 1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2*(n-1)/(mu+1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 3*(n - mu)/(mu + 2)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 4*mu/(n+mu)": [
+    "holds",
+    3
+   ],
+   "lambda1^2 >= 4*mu/n": [
+    "holds",
+    3
+   ],
+   "lambda1^2 >= n - 2*mu": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= n - 2*mu + 1": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= sqrt(5) + (sqrt(5)-1)/2 * (n - 2*mu)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= sqrt(n)": [
+    "refuted",
+    4
+   ],
+   "leaves <= alpha": [
+    "holds",
+    3
+   ],
+   "leaves <= n - diam + 1": [
+    "holds",
+    3
+   ],
+   "leaves >= 0.5*(n - diam)": [
+    "refuted",
+    4
+   ],
+   "leaves >= 2*(mu - diam)": [
+    "refuted",
+    4
+   ],
+   "leaves >= 2*(n/diam) - 1": [
+    "holds",
+    3
+   ],
+   "leaves >= Delta": [
+    "holds",
+    3
+   ],
+   "leaves >= alpha - diam + 1": [
+    "holds",
+    3
+   ],
+   "leaves >= alpha - gamma - 1": [
+    "holds",
+    3
+   ],
+   "leaves >= alpha - mu + 1": [
+    "holds",
+    3
+   ],
+   "mu <= n - alpha": [
+    "holds",
+    3
+   ],
+   "mu >= n - alpha": [
+    "holds",
+    3
+   ],
+   "wiener >= 2*(Delta*mu)": [
+    "holds",
+    3
+   ],
+   "wiener >= 2*(alpha*mu)": [
+    "holds",
+    3
+   ],
+   "wiener >= 2*(diam)": [
+    "holds",
+    3
+   ],
+   "wiener >= Delta*alpha": [
+    "holds",
+    3
+   ],
+   "wiener >= alpha*diam": [
+    "holds",
+    3
+   ],
+   "wiener >= alpha*leaves": [
+    "holds",
+    3
+   ],
+   "wiener >= mu + n": [
+    "holds",
+    3
+   ],
+   "wiener >= mu*n + 1": [
+    "holds",
+    3
+   ],
+   "wiener >= n + 1": [
+    "holds",
+    3
+   ]
+  },
+  "withdrawn": 0
+ },
+ "F3": {
+  "cards": {
+   "library": 2,
+   "survivors": 1,
+   "template": 1
+  },
+  "claims": 96,
+  "contradicted": [],
+  "disputed": 0,
+  "refused": {},
+  "refuted_in_reach": 45,
+  "table": {
+   "Delta <= leaves": [
+    "holds",
+    4
+   ],
+   "Delta >= 0.5*(alpha - gamma)": [
+    "refuted",
+    4
+   ],
+   "Delta >= 0.5*(diam/mu) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= 0.5*(gamma) - 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= 0.5*(n/alpha) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= 2*(mu - diam) - 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= 2*(mu/n) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= alpha/diam + 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= diam/mu": [
+    "holds",
+    4
+   ],
+   "Delta >= gamma/mu + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= mu - gamma": [
+    "refuted",
+    4
+   ],
+   "Delta >= n/alpha": [
+    "holds",
+    4
+   ],
+   "Delta >= n/diam": [
+    "refuted",
+    4
+   ],
+   "Delta >= n/gamma - 1": [
+    "holds",
+    4
+   ],
+   "Delta >= sqrt(leaves)": [
+    "refuted",
+    4
+   ],
+   "alpha <= n - mu": [
+    "holds",
+    4
+   ],
+   "alpha >= n - mu": [
+    "holds",
+    4
+   ],
+   "diam <= n - leaves + 1": [
+    "holds",
+    4
+   ],
+   "diam >= 0.5*(alpha - Delta)": [
+    "refuted",
+    4
+   ],
+   "diam >= 0.5*(n - leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu - leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu/Delta) + 1": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu/gamma)": [
+    "holds",
+    4
+   ],
+   "diam >= 2*(n/leaves) - 1": [
+    "holds",
+    4
+   ],
+   "diam >= alpha - leaves + 1": [
+    "refuted",
+    4
+   ],
+   "diam >= alpha/Delta + 1": [
+    "refuted",
+    4
+   ],
+   "diam >= n/Delta": [
+    "refuted",
+    4
+   ],
+   "diam >= sqrt(mu) + 1": [
+    "refuted",
+    4
+   ],
+   "gamma <= 0.5*(leaves + mu) + 1": [
+    "refuted",
+    4
+   ],
+   "gamma <= mu": [
+    "holds",
+    4
+   ],
+   "gamma >= 0.5*(alpha - Delta) - 1": [
+    "refuted",
+    4
+   ],
+   "gamma >= 0.5*(alpha - leaves) + 1": [
+    "holds",
+    4
+   ],
+   "gamma >= 0.5*(diam - alpha) + 1": [
+    "holds",
+    4
+   ],
+   "gamma >= 2*(mu - diam)": [
+    "refuted",
+    4
+   ],
+   "gamma >= 2*(mu/alpha)": [
+    "holds",
+    4
+   ],
+   "gamma >= 2*(mu/diam)": [
+    "holds",
+    4
+   ],
+   "gamma >= alpha - leaves - 1": [
+    "holds",
+    4
+   ],
+   "gamma >= alpha/Delta": [
+    "holds",
+    4
+   ],
+   "gamma >= mu - Delta": [
+    "refuted",
+    4
+   ],
+   "gamma >= sqrt(mu)": [
+    "holds",
+    4
+   ],
+   "lambda1 + mu >= sqrt(n - 1) + 1": [
+    "refuted",
+    4
+   ],
+   "lambda1 >= sqrt(Delta)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (2 - 2/n)^2": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (2*(n-1)/n)^2": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (n + mu)/4": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu + 2) * (sqrt(5)-1)/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu) + 2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu) + sqrt(mu)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)*(sqrt(2)-1) + sqrt(2)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)*3/10 + 11/5": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)/2 + 2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - mu)/(mu+1) + 1": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (n - mu)/3 + 3/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - mu)^2 / n": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n+1)/2 - 7/10*(mu-1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n-1)/mu": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (sqrt(5)-1)/2 * (n - 2*mu) + 5/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (sqrt(n) - sqrt(mu))^2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 1 + mu/10": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 1 + n/(mu+2)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/10": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/5": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + (mu-1)/5": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2 + (sqrt(mu)-1)/10": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + 0.3*(n-3)/(mu+1)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + mu/n": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2*(n - mu)/(mu + 1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2*(n-1)/(mu+1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 3*(n - mu)/(mu + 2)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 4*mu/(n+mu)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 4*mu/n": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= n - 2*mu": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= n - 2*mu + 1": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= sqrt(5) + (sqrt(5)-1)/2 * (n - 2*mu)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= sqrt(n)": [
+    "refuted",
+    4
+   ],
+   "leaves <= alpha": [
+    "holds",
+    4
+   ],
+   "leaves <= n - diam + 1": [
+    "holds",
+    4
+   ],
+   "leaves >= 0.5*(n - diam)": [
+    "refuted",
+    4
+   ],
+   "leaves >= 2*(mu - diam)": [
+    "refuted",
+    4
+   ],
+   "leaves >= 2*(n/diam) - 1": [
+    "holds",
+    4
+   ],
+   "leaves >= Delta": [
+    "holds",
+    4
+   ],
+   "leaves >= alpha - diam + 1": [
+    "refuted",
+    4
+   ],
+   "leaves >= alpha - gamma - 1": [
+    "holds",
+    4
+   ],
+   "leaves >= alpha - mu + 1": [
+    "holds",
+    4
+   ],
+   "mu <= n - alpha": [
+    "holds",
+    4
+   ],
+   "mu >= n - alpha": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(Delta*mu)": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(alpha*mu)": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(diam)": [
+    "holds",
+    4
+   ],
+   "wiener >= Delta*alpha": [
+    "holds",
+    4
+   ],
+   "wiener >= alpha*diam": [
+    "holds",
+    4
+   ],
+   "wiener >= alpha*leaves": [
+    "holds",
+    4
+   ],
+   "wiener >= mu + n": [
+    "holds",
+    4
+   ],
+   "wiener >= mu*n + 1": [
+    "holds",
+    4
+   ],
+   "wiener >= n + 1": [
+    "holds",
+    4
+   ]
+  },
+  "withdrawn": 0
+ },
+ "F4": {
+  "cards": {
+   "disagreement": 86,
+   "library": 2,
+   "survivors": 1
+  },
+  "claims": 88,
+  "contradicted": [],
+  "disputed": 86,
+  "refused": {},
+  "refuted_in_reach": 0,
+  "table": {
+   "Delta >= 0.5*(alpha - gamma)": [
+    "disputed",
+    0
+   ],
+   "Delta >= 0.5*(diam/mu) + 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= 0.5*(gamma) - 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= 0.5*(n/alpha) + 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= 2*(mu - diam) - 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= 2*(mu/n) + 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= alpha/diam + 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= diam/mu": [
+    "disputed",
+    0
+   ],
+   "Delta >= gamma/mu + 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= mu - gamma": [
+    "disputed",
+    0
+   ],
+   "Delta >= n/alpha": [
+    "disputed",
+    0
+   ],
+   "Delta >= n/diam": [
+    "disputed",
+    0
+   ],
+   "Delta >= n/gamma - 1": [
+    "disputed",
+    0
+   ],
+   "Delta >= sqrt(leaves)": [
+    "disputed",
+    0
+   ],
+   "diam >= 0.5*(alpha - Delta)": [
+    "disputed",
+    0
+   ],
+   "diam >= 0.5*(n - leaves)": [
+    "disputed",
+    0
+   ],
+   "diam >= 2*(mu - leaves)": [
+    "disputed",
+    0
+   ],
+   "diam >= 2*(mu/Delta) + 1": [
+    "disputed",
+    0
+   ],
+   "diam >= 2*(mu/gamma)": [
+    "disputed",
+    0
+   ],
+   "diam >= 2*(n/leaves) - 1": [
+    "disputed",
+    0
+   ],
+   "diam >= alpha/Delta + 1": [
+    "disputed",
+    0
+   ],
+   "diam >= n/Delta": [
+    "disputed",
+    0
+   ],
+   "diam >= sqrt(mu) + 1": [
+    "disputed",
+    0
+   ],
+   "gamma <= 0.5*(leaves + mu) + 1": [
+    "disputed",
+    0
+   ],
+   "gamma <= mu": [
+    "disputed",
+    0
+   ],
+   "gamma >= 0.5*(alpha - Delta) - 1": [
+    "disputed",
+    0
+   ],
+   "gamma >= 0.5*(alpha - leaves) + 1": [
+    "disputed",
+    0
+   ],
+   "gamma >= 0.5*(diam - alpha) + 1": [
+    "disputed",
+    0
+   ],
+   "gamma >= 2*(mu - diam)": [
+    "disputed",
+    0
+   ],
+   "gamma >= 2*(mu/alpha)": [
+    "disputed",
+    0
+   ],
+   "gamma >= 2*(mu/diam)": [
+    "disputed",
+    0
+   ],
+   "gamma >= alpha/Delta": [
+    "disputed",
+    0
+   ],
+   "gamma >= sqrt(mu)": [
+    "disputed",
+    0
+   ],
+   "lambda1 + mu >= sqrt(n - 1) + 1": [
+    "disputed",
+    0
+   ],
+   "lambda1 >= sqrt(Delta)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (2*(n-1)/n)^2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n + mu)/4": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - 2*mu + 2) * (sqrt(5)-1)/2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - 2*mu) + 2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - 2*mu) + sqrt(mu)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - 2*mu)*(sqrt(2)-1) + sqrt(2)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - 2*mu)*3/10 + 11/5": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - 2*mu)/2 + 2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - mu)/(mu+1) + 1": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - mu)/3 + 3/2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - mu)^2 / n": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n+1)/2 - 7/10*(mu-1)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n-1)/mu": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (sqrt(5)-1)/2 * (n - 2*mu) + 5/2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (sqrt(n) - sqrt(mu))^2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 1 + mu/10": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 1 + n/(mu+2)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/10": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/5": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2 + (mu-1)/5": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2 + (sqrt(mu)-1)/10": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2 + 0.3*(n-3)/(mu+1)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2 + mu/n": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2*(n - mu)/(mu + 1)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2*(n-1)/(mu+1)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 3*(n - mu)/(mu + 2)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 4*mu/(n+mu)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 4*mu/n": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= n - 2*mu": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= n - 2*mu + 1": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= sqrt(5) + (sqrt(5)-1)/2 * (n - 2*mu)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= sqrt(n)": [
+    "disputed",
+    0
+   ],
+   "leaves <= alpha": [
+    "disputed",
+    0
+   ],
+   "leaves <= n - diam + 1": [
+    "disputed",
+    0
+   ],
+   "leaves >= 0.5*(n - diam)": [
+    "disputed",
+    0
+   ],
+   "leaves >= 2*(mu - diam)": [
+    "disputed",
+    0
+   ],
+   "leaves >= 2*(n/diam) - 1": [
+    "disputed",
+    0
+   ],
+   "leaves >= Delta": [
+    "disputed",
+    0
+   ],
+   "leaves >= alpha - diam + 1": [
+    "disputed",
+    0
+   ],
+   "leaves >= alpha - gamma - 1": [
+    "disputed",
+    0
+   ],
+   "leaves >= alpha - mu + 1": [
+    "disputed",
+    0
+   ],
+   "mu <= n - alpha": [
+    "holds",
+    4
+   ],
+   "mu >= n - alpha": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(Delta*mu)": [
+    "disputed",
+    0
+   ],
+   "wiener >= 2*(alpha*mu)": [
+    "disputed",
+    0
+   ],
+   "wiener >= 2*(diam)": [
+    "disputed",
+    0
+   ],
+   "wiener >= Delta*alpha": [
+    "disputed",
+    0
+   ],
+   "wiener >= alpha*diam": [
+    "disputed",
+    0
+   ],
+   "wiener >= alpha*leaves": [
+    "disputed",
+    0
+   ],
+   "wiener >= mu + n": [
+    "disputed",
+    0
+   ],
+   "wiener >= mu*n + 1": [
+    "disputed",
+    0
+   ],
+   "wiener >= n + 1": [
+    "disputed",
+    0
+   ]
+  },
+  "withdrawn": 86
+ },
+ "F5": {
+  "cards": {
+   "disagreement": 8,
+   "library": 2,
+   "survivors": 1,
+   "template": 1
+  },
+  "claims": 88,
+  "contradicted": [],
+  "disputed": 8,
+  "refused": {},
+  "refuted_in_reach": 36,
+  "table": {
+   "Delta >= 0.5*(alpha - gamma)": [
+    "refuted",
+    4
+   ],
+   "Delta >= 0.5*(diam/mu) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= 0.5*(gamma) - 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= 0.5*(n/alpha) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= 2*(mu - diam) - 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= 2*(mu/n) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= alpha/diam + 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= diam/mu": [
+    "holds",
+    4
+   ],
+   "Delta >= gamma/mu + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= mu - gamma": [
+    "refuted",
+    4
+   ],
+   "Delta >= n/alpha": [
+    "holds",
+    4
+   ],
+   "Delta >= n/diam": [
+    "refuted",
+    4
+   ],
+   "Delta >= n/gamma - 1": [
+    "holds",
+    4
+   ],
+   "Delta >= sqrt(leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 0.5*(alpha - Delta)": [
+    "refuted",
+    4
+   ],
+   "diam >= 0.5*(n - leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu - leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu/Delta) + 1": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu/gamma)": [
+    "holds",
+    4
+   ],
+   "diam >= 2*(n/leaves) - 1": [
+    "holds",
+    4
+   ],
+   "diam >= alpha/Delta + 1": [
+    "refuted",
+    4
+   ],
+   "diam >= n/Delta": [
+    "refuted",
+    4
+   ],
+   "diam >= sqrt(mu) + 1": [
+    "refuted",
+    4
+   ],
+   "gamma <= 0.5*(leaves + mu) + 1": [
+    "refuted",
+    4
+   ],
+   "gamma <= mu": [
+    "holds",
+    4
+   ],
+   "gamma >= 0.5*(alpha - Delta) - 1": [
+    "refuted",
+    4
+   ],
+   "gamma >= 0.5*(alpha - leaves) + 1": [
+    "holds",
+    4
+   ],
+   "gamma >= 0.5*(diam - alpha) + 1": [
+    "holds",
+    4
+   ],
+   "gamma >= 2*(mu - diam)": [
+    "refuted",
+    4
+   ],
+   "gamma >= 2*(mu/alpha)": [
+    "holds",
+    4
+   ],
+   "gamma >= 2*(mu/diam)": [
+    "holds",
+    4
+   ],
+   "gamma >= alpha/Delta": [
+    "holds",
+    4
+   ],
+   "gamma >= sqrt(mu)": [
+    "holds",
+    4
+   ],
+   "lambda1 + mu >= sqrt(n - 1) + 1": [
+    "disputed",
+    1
+   ],
+   "lambda1 >= sqrt(Delta)": [
+    "disputed",
+    1
+   ],
+   "lambda1^2 >= (2*(n-1)/n)^2": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (n + mu)/4": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu + 2) * (sqrt(5)-1)/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu) + 2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu) + sqrt(mu)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (n - 2*mu)*(sqrt(2)-1) + sqrt(2)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)*3/10 + 11/5": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)/2 + 2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - mu)/(mu+1) + 1": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (n - mu)/3 + 3/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - mu)^2 / n": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n+1)/2 - 7/10*(mu-1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n-1)/mu": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= (sqrt(5)-1)/2 * (n - 2*mu) + 5/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (sqrt(n) - sqrt(mu))^2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 1 + mu/10": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 1 + n/(mu+2)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/10": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/5": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + (mu-1)/5": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2 + (sqrt(mu)-1)/10": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + 0.3*(n-3)/(mu+1)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + mu/n": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2*(n - mu)/(mu + 1)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 2*(n-1)/(mu+1)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 3*(n - mu)/(mu + 2)": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= 4*mu/(n+mu)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 4*mu/n": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= n - 2*mu": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= n - 2*mu + 1": [
+    "disputed",
+    0
+   ],
+   "lambda1^2 >= sqrt(5) + (sqrt(5)-1)/2 * (n - 2*mu)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= sqrt(n)": [
+    "refuted",
+    4
+   ],
+   "leaves <= alpha": [
+    "holds",
+    4
+   ],
+   "leaves <= n - diam + 1": [
+    "holds",
+    4
+   ],
+   "leaves >= 0.5*(n - diam)": [
+    "refuted",
+    4
+   ],
+   "leaves >= 2*(mu - diam)": [
+    "refuted",
+    4
+   ],
+   "leaves >= 2*(n/diam) - 1": [
+    "holds",
+    4
+   ],
+   "leaves >= Delta": [
+    "holds",
+    4
+   ],
+   "leaves >= alpha - diam + 1": [
+    "refuted",
+    4
+   ],
+   "leaves >= alpha - gamma - 1": [
+    "holds",
+    4
+   ],
+   "leaves >= alpha - mu + 1": [
+    "holds",
+    4
+   ],
+   "mu <= n - alpha": [
+    "holds",
+    4
+   ],
+   "mu >= n - alpha": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(Delta*mu)": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(alpha*mu)": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(diam)": [
+    "holds",
+    4
+   ],
+   "wiener >= Delta*alpha": [
+    "holds",
+    4
+   ],
+   "wiener >= alpha*diam": [
+    "holds",
+    4
+   ],
+   "wiener >= alpha*leaves": [
+    "holds",
+    4
+   ],
+   "wiener >= mu + n": [
+    "holds",
+    4
+   ],
+   "wiener >= mu*n + 1": [
+    "holds",
+    4
+   ],
+   "wiener >= n + 1": [
+    "holds",
+    4
+   ]
+  },
+  "withdrawn": 8
+ },
+ "F6": {
+  "cards": {
+   "library": 2,
+   "survivors": 1,
+   "template": 1
+  },
+  "claims": 88,
+  "contradicted": [],
+  "disputed": 0,
+  "refused": {},
+  "refuted_in_reach": 42,
+  "table": {
+   "Delta >= 0.5*(alpha - gamma)": [
+    "refuted",
+    4
+   ],
+   "Delta >= 0.5*(diam/mu) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= 0.5*(gamma) - 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= 0.5*(n/alpha) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= 2*(mu - diam) - 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= 2*(mu/n) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= alpha/diam + 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= diam/mu": [
+    "holds",
+    4
+   ],
+   "Delta >= gamma/mu + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= mu - gamma": [
+    "refuted",
+    4
+   ],
+   "Delta >= n/alpha": [
+    "holds",
+    4
+   ],
+   "Delta >= n/diam": [
+    "refuted",
+    4
+   ],
+   "Delta >= n/gamma - 1": [
+    "holds",
+    4
+   ],
+   "Delta >= sqrt(leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 0.5*(alpha - Delta)": [
+    "refuted",
+    4
+   ],
+   "diam >= 0.5*(n - leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu - leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu/Delta) + 1": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu/gamma)": [
+    "holds",
+    4
+   ],
+   "diam >= 2*(n/leaves) - 1": [
+    "holds",
+    4
+   ],
+   "diam >= alpha/Delta + 1": [
+    "refuted",
+    4
+   ],
+   "diam >= n/Delta": [
+    "refuted",
+    4
+   ],
+   "diam >= sqrt(mu) + 1": [
+    "refuted",
+    4
+   ],
+   "gamma <= 0.5*(leaves + mu) + 1": [
+    "refuted",
+    4
+   ],
+   "gamma <= mu": [
+    "holds",
+    4
+   ],
+   "gamma >= 0.5*(alpha - Delta) - 1": [
+    "refuted",
+    4
+   ],
+   "gamma >= 0.5*(alpha - leaves) + 1": [
+    "holds",
+    4
+   ],
+   "gamma >= 0.5*(diam - alpha) + 1": [
+    "holds",
+    4
+   ],
+   "gamma >= 2*(mu - diam)": [
+    "refuted",
+    4
+   ],
+   "gamma >= 2*(mu/alpha)": [
+    "holds",
+    4
+   ],
+   "gamma >= 2*(mu/diam)": [
+    "holds",
+    4
+   ],
+   "gamma >= alpha/Delta": [
+    "holds",
+    4
+   ],
+   "gamma >= sqrt(mu)": [
+    "holds",
+    4
+   ],
+   "lambda1 + mu >= sqrt(n - 1) + 1": [
+    "refuted",
+    4
+   ],
+   "lambda1 >= sqrt(Delta)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (2*(n-1)/n)^2": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (n + mu)/4": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu + 2) * (sqrt(5)-1)/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu) + 2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu) + sqrt(mu)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)*(sqrt(2)-1) + sqrt(2)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)*3/10 + 11/5": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)/2 + 2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - mu)/(mu+1) + 1": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (n - mu)/3 + 3/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - mu)^2 / n": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n+1)/2 - 7/10*(mu-1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n-1)/mu": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (sqrt(5)-1)/2 * (n - 2*mu) + 5/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (sqrt(n) - sqrt(mu))^2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 1 + mu/10": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 1 + n/(mu+2)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/10": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/5": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + (mu-1)/5": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2 + (sqrt(mu)-1)/10": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + 0.3*(n-3)/(mu+1)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + mu/n": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2*(n - mu)/(mu + 1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2*(n-1)/(mu+1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 3*(n - mu)/(mu + 2)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 4*mu/(n+mu)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 4*mu/n": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= n - 2*mu": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= n - 2*mu + 1": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= sqrt(5) + (sqrt(5)-1)/2 * (n - 2*mu)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= sqrt(n)": [
+    "refuted",
+    4
+   ],
+   "leaves <= alpha": [
+    "holds",
+    4
+   ],
+   "leaves <= n - diam + 1": [
+    "holds",
+    4
+   ],
+   "leaves >= 0.5*(n - diam)": [
+    "refuted",
+    4
+   ],
+   "leaves >= 2*(mu - diam)": [
+    "refuted",
+    4
+   ],
+   "leaves >= 2*(n/diam) - 1": [
+    "holds",
+    4
+   ],
+   "leaves >= Delta": [
+    "holds",
+    4
+   ],
+   "leaves >= alpha - diam + 1": [
+    "refuted",
+    4
+   ],
+   "leaves >= alpha - gamma - 1": [
+    "holds",
+    4
+   ],
+   "leaves >= alpha - mu + 1": [
+    "holds",
+    4
+   ],
+   "mu <= n - alpha": [
+    "holds",
+    4
+   ],
+   "mu >= n - alpha": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(Delta*mu)": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(alpha*mu)": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(diam)": [
+    "holds",
+    4
+   ],
+   "wiener >= Delta*alpha": [
+    "holds",
+    4
+   ],
+   "wiener >= alpha*diam": [
+    "holds",
+    4
+   ],
+   "wiener >= alpha*leaves": [
+    "holds",
+    4
+   ],
+   "wiener >= mu + n": [
+    "holds",
+    4
+   ],
+   "wiener >= mu*n + 1": [
+    "holds",
+    4
+   ],
+   "wiener >= n + 1": [
+    "holds",
+    4
+   ]
+  },
+  "withdrawn": 0
+ },
+ "F7": {
+  "cards": {
+   "disagreement": 22,
+   "library": 2,
+   "survivors": 1
+  },
+  "claims": 88,
+  "contradicted": [],
+  "disputed": 0,
+  "refused": {},
+  "refuted_in_reach": 42,
+  "table": {
+   "Delta >= 0.5*(alpha - gamma)": [
+    "refuted",
+    4
+   ],
+   "Delta >= 0.5*(diam/mu) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= 0.5*(gamma) - 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= 0.5*(n/alpha) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= 2*(mu - diam) - 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= 2*(mu/n) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= alpha/diam + 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= diam/mu": [
+    "holds",
+    4
+   ],
+   "Delta >= gamma/mu + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= mu - gamma": [
+    "refuted",
+    4
+   ],
+   "Delta >= n/alpha": [
+    "holds",
+    4
+   ],
+   "Delta >= n/diam": [
+    "refuted",
+    4
+   ],
+   "Delta >= n/gamma - 1": [
+    "holds",
+    4
+   ],
+   "Delta >= sqrt(leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 0.5*(alpha - Delta)": [
+    "refuted",
+    4
+   ],
+   "diam >= 0.5*(n - leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu - leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu/Delta) + 1": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu/gamma)": [
+    "holds",
+    4
+   ],
+   "diam >= 2*(n/leaves) - 1": [
+    "holds",
+    4
+   ],
+   "diam >= alpha/Delta + 1": [
+    "refuted",
+    4
+   ],
+   "diam >= n/Delta": [
+    "refuted",
+    4
+   ],
+   "diam >= sqrt(mu) + 1": [
+    "refuted",
+    4
+   ],
+   "gamma <= 0.5*(leaves + mu) + 1": [
+    "refuted",
+    4
+   ],
+   "gamma <= mu": [
+    "holds",
+    4
+   ],
+   "gamma >= 0.5*(alpha - Delta) - 1": [
+    "refuted",
+    4
+   ],
+   "gamma >= 0.5*(alpha - leaves) + 1": [
+    "holds",
+    4
+   ],
+   "gamma >= 0.5*(diam - alpha) + 1": [
+    "holds",
+    4
+   ],
+   "gamma >= 2*(mu - diam)": [
+    "refuted",
+    4
+   ],
+   "gamma >= 2*(mu/alpha)": [
+    "holds",
+    4
+   ],
+   "gamma >= 2*(mu/diam)": [
+    "holds",
+    4
+   ],
+   "gamma >= alpha/Delta": [
+    "holds",
+    4
+   ],
+   "gamma >= sqrt(mu)": [
+    "holds",
+    4
+   ],
+   "lambda1 + mu >= sqrt(n - 1) + 1": [
+    "refuted",
+    4
+   ],
+   "lambda1 >= sqrt(Delta)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (2*(n-1)/n)^2": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (n + mu)/4": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu + 2) * (sqrt(5)-1)/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu) + 2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu) + sqrt(mu)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)*(sqrt(2)-1) + sqrt(2)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)*3/10 + 11/5": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)/2 + 2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - mu)/(mu+1) + 1": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (n - mu)/3 + 3/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - mu)^2 / n": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n+1)/2 - 7/10*(mu-1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n-1)/mu": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (sqrt(5)-1)/2 * (n - 2*mu) + 5/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (sqrt(n) - sqrt(mu))^2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 1 + mu/10": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 1 + n/(mu+2)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/10": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/5": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + (mu-1)/5": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2 + (sqrt(mu)-1)/10": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + 0.3*(n-3)/(mu+1)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + mu/n": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2*(n - mu)/(mu + 1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2*(n-1)/(mu+1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 3*(n - mu)/(mu + 2)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 4*mu/(n+mu)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 4*mu/n": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= n - 2*mu": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= n - 2*mu + 1": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= sqrt(5) + (sqrt(5)-1)/2 * (n - 2*mu)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= sqrt(n)": [
+    "refuted",
+    4
+   ],
+   "leaves <= alpha": [
+    "holds",
+    4
+   ],
+   "leaves <= n - diam + 1": [
+    "holds",
+    4
+   ],
+   "leaves >= 0.5*(n - diam)": [
+    "refuted",
+    4
+   ],
+   "leaves >= 2*(mu - diam)": [
+    "refuted",
+    4
+   ],
+   "leaves >= 2*(n/diam) - 1": [
+    "holds",
+    4
+   ],
+   "leaves >= Delta": [
+    "holds",
+    4
+   ],
+   "leaves >= alpha - diam + 1": [
+    "refuted",
+    4
+   ],
+   "leaves >= alpha - gamma - 1": [
+    "holds",
+    4
+   ],
+   "leaves >= alpha - mu + 1": [
+    "holds",
+    4
+   ],
+   "mu <= n - alpha": [
+    "holds",
+    4
+   ],
+   "mu >= n - alpha": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(Delta*mu)": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(alpha*mu)": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(diam)": [
+    "holds",
+    4
+   ],
+   "wiener >= Delta*alpha": [
+    "holds",
+    4
+   ],
+   "wiener >= alpha*diam": [
+    "holds",
+    4
+   ],
+   "wiener >= alpha*leaves": [
+    "holds",
+    4
+   ],
+   "wiener >= mu + n": [
+    "holds",
+    4
+   ],
+   "wiener >= mu*n + 1": [
+    "holds",
+    4
+   ],
+   "wiener >= n + 1": [
+    "holds",
+    4
+   ]
+  },
+  "withdrawn": 0
+ },
+ "F8": {
+  "cards": {
+   "alert": 1
+  },
+  "claims": 0,
+  "contradicted": [],
+  "disputed": 0,
+  "refused": {},
+  "refuted_in_reach": 0,
+  "table": {},
+  "withdrawn": 0
+ },
+ "F8-clean": {
+  "cards": {
+   "survivors": 1
+  },
+  "claims": 6,
+  "contradicted": [],
+  "disputed": 0,
+  "refused": {},
+  "refuted_in_reach": 2,
+  "table": {
+   "lambda1^2 >= (2*(n-1)/n)^2": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu) + 2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - mu)/(mu+1) + 1": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (sqrt(n) - sqrt(mu))^2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 1 + n/(mu+2)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2": [
+    "holds",
+    4
+   ]
+  },
+  "withdrawn": 0
+ },
+ "F9": {
+  "cards": {
+   "alert": 5,
+   "library": 2,
+   "survivors": 1,
+   "template": 1
+  },
+  "claims": 62,
+  "contradicted": [],
+  "disputed": 0,
+  "refused": {},
+  "refuted_in_reach": 23,
+  "table": {
+   "Delta >= 0.5*(alpha - gamma)": [
+    "refuted",
+    4
+   ],
+   "Delta >= 0.5*(diam/mu) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= 0.5*(gamma) - 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= 0.5*(n/alpha) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= 2*(mu - diam) - 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= 2*(mu/n) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= alpha/diam + 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= diam/mu": [
+    "holds",
+    4
+   ],
+   "Delta >= gamma/mu + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= mu - gamma": [
+    "refuted",
+    4
+   ],
+   "Delta >= n/alpha": [
+    "holds",
+    4
+   ],
+   "Delta >= n/diam": [
+    "refuted",
+    4
+   ],
+   "Delta >= n/gamma - 1": [
+    "holds",
+    4
+   ],
+   "Delta >= sqrt(leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 0.5*(alpha - Delta)": [
+    "refuted",
+    4
+   ],
+   "diam >= 0.5*(n - leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu - leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu/Delta) + 1": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu/gamma)": [
+    "holds",
+    4
+   ],
+   "diam >= 2*(n/leaves) - 1": [
+    "holds",
+    4
+   ],
+   "diam >= alpha/Delta + 1": [
+    "refuted",
+    4
+   ],
+   "diam >= n/Delta": [
+    "refuted",
+    4
+   ],
+   "diam >= sqrt(mu) + 1": [
+    "refuted",
+    4
+   ],
+   "gamma <= 0.5*(leaves + mu) + 1": [
+    "refuted",
+    4
+   ],
+   "gamma <= mu": [
+    "holds",
+    4
+   ],
+   "gamma >= 0.5*(alpha - Delta) - 1": [
+    "refuted",
+    4
+   ],
+   "gamma >= 0.5*(alpha - leaves) + 1": [
+    "holds",
+    4
+   ],
+   "gamma >= 0.5*(diam - alpha) + 1": [
+    "holds",
+    4
+   ],
+   "gamma >= 2*(mu - diam)": [
+    "refuted",
+    4
+   ],
+   "gamma >= 2*(mu/alpha)": [
+    "holds",
+    4
+   ],
+   "gamma >= 2*(mu/diam)": [
+    "holds",
+    4
+   ],
+   "gamma >= alpha/Delta": [
+    "holds",
+    4
+   ],
+   "gamma >= sqrt(mu)": [
+    "holds",
+    4
+   ],
+   "lambda1 + mu >= sqrt(n - 1) + 1": [
+    "refuted",
+    4
+   ],
+   "lambda1 >= sqrt(Delta)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (2*(n-1)/n)^2": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (n-1)/mu": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2*(n-1)/(mu+1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 4*mu/(n+mu)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 4*mu/n": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= sqrt(n)": [
+    "refuted",
+    4
+   ],
+   "leaves <= alpha": [
+    "holds",
+    4
+   ],
+   "leaves <= n - diam + 1": [
+    "holds",
+    4
+   ],
+   "leaves >= 0.5*(n - diam)": [
+    "refuted",
+    4
+   ],
+   "leaves >= 2*(mu - diam)": [
+    "refuted",
+    4
+   ],
+   "leaves >= 2*(n/diam) - 1": [
+    "holds",
+    4
+   ],
+   "leaves >= Delta": [
+    "holds",
+    4
+   ],
+   "leaves >= alpha - diam + 1": [
+    "refuted",
+    4
+   ],
+   "leaves >= alpha - gamma - 1": [
+    "holds",
+    4
+   ],
+   "leaves >= alpha - mu + 1": [
+    "holds",
+    4
+   ],
+   "mu <= n - alpha": [
+    "holds",
+    4
+   ],
+   "mu >= n - alpha": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(Delta*mu)": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(alpha*mu)": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(diam)": [
+    "holds",
+    4
+   ],
+   "wiener >= Delta*alpha": [
+    "holds",
+    4
+   ],
+   "wiener >= alpha*diam": [
+    "holds",
+    4
+   ],
+   "wiener >= alpha*leaves": [
+    "holds",
+    4
+   ],
+   "wiener >= mu + n": [
+    "holds",
+    4
+   ],
+   "wiener >= mu*n + 1": [
+    "holds",
+    4
+   ],
+   "wiener >= n + 1": [
+    "holds",
+    4
+   ]
+  },
+  "withdrawn": 0
+ },
+ "clean": {
+  "cards": {
+   "library": 2,
+   "survivors": 1,
+   "template": 1
+  },
+  "claims": 88,
+  "contradicted": [],
+  "disputed": 0,
+  "refused": {},
+  "refuted_in_reach": 42,
+  "table": {
+   "Delta >= 0.5*(alpha - gamma)": [
+    "refuted",
+    4
+   ],
+   "Delta >= 0.5*(diam/mu) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= 0.5*(gamma) - 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= 0.5*(n/alpha) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= 2*(mu - diam) - 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= 2*(mu/n) + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= alpha/diam + 1": [
+    "refuted",
+    4
+   ],
+   "Delta >= diam/mu": [
+    "holds",
+    4
+   ],
+   "Delta >= gamma/mu + 1": [
+    "holds",
+    4
+   ],
+   "Delta >= mu - gamma": [
+    "refuted",
+    4
+   ],
+   "Delta >= n/alpha": [
+    "holds",
+    4
+   ],
+   "Delta >= n/diam": [
+    "refuted",
+    4
+   ],
+   "Delta >= n/gamma - 1": [
+    "holds",
+    4
+   ],
+   "Delta >= sqrt(leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 0.5*(alpha - Delta)": [
+    "refuted",
+    4
+   ],
+   "diam >= 0.5*(n - leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu - leaves)": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu/Delta) + 1": [
+    "refuted",
+    4
+   ],
+   "diam >= 2*(mu/gamma)": [
+    "holds",
+    4
+   ],
+   "diam >= 2*(n/leaves) - 1": [
+    "holds",
+    4
+   ],
+   "diam >= alpha/Delta + 1": [
+    "refuted",
+    4
+   ],
+   "diam >= n/Delta": [
+    "refuted",
+    4
+   ],
+   "diam >= sqrt(mu) + 1": [
+    "refuted",
+    4
+   ],
+   "gamma <= 0.5*(leaves + mu) + 1": [
+    "refuted",
+    4
+   ],
+   "gamma <= mu": [
+    "holds",
+    4
+   ],
+   "gamma >= 0.5*(alpha - Delta) - 1": [
+    "refuted",
+    4
+   ],
+   "gamma >= 0.5*(alpha - leaves) + 1": [
+    "holds",
+    4
+   ],
+   "gamma >= 0.5*(diam - alpha) + 1": [
+    "holds",
+    4
+   ],
+   "gamma >= 2*(mu - diam)": [
+    "refuted",
+    4
+   ],
+   "gamma >= 2*(mu/alpha)": [
+    "holds",
+    4
+   ],
+   "gamma >= 2*(mu/diam)": [
+    "holds",
+    4
+   ],
+   "gamma >= alpha/Delta": [
+    "holds",
+    4
+   ],
+   "gamma >= sqrt(mu)": [
+    "holds",
+    4
+   ],
+   "lambda1 + mu >= sqrt(n - 1) + 1": [
+    "refuted",
+    4
+   ],
+   "lambda1 >= sqrt(Delta)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (2*(n-1)/n)^2": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (n + mu)/4": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu + 2) * (sqrt(5)-1)/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu) + 2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu) + sqrt(mu)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)*(sqrt(2)-1) + sqrt(2)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)*3/10 + 11/5": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - 2*mu)/2 + 2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - mu)/(mu+1) + 1": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (n - mu)/3 + 3/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n - mu)^2 / n": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n+1)/2 - 7/10*(mu-1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (n-1)/mu": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= (sqrt(5)-1)/2 * (n - 2*mu) + 5/2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= (sqrt(n) - sqrt(mu))^2": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 1 + mu/10": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 1 + n/(mu+2)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/10": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + (2*mu - n)/5": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + (mu-1)/5": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2 + (sqrt(mu)-1)/10": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + 0.3*(n-3)/(mu+1)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 2 + mu/n": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2*(n - mu)/(mu + 1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 2*(n-1)/(mu+1)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 3*(n - mu)/(mu + 2)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= 4*mu/(n+mu)": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= 4*mu/n": [
+    "holds",
+    4
+   ],
+   "lambda1^2 >= n - 2*mu": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= n - 2*mu + 1": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= sqrt(5) + (sqrt(5)-1)/2 * (n - 2*mu)": [
+    "refuted",
+    4
+   ],
+   "lambda1^2 >= sqrt(n)": [
+    "refuted",
+    4
+   ],
+   "leaves <= alpha": [
+    "holds",
+    4
+   ],
+   "leaves <= n - diam + 1": [
+    "holds",
+    4
+   ],
+   "leaves >= 0.5*(n - diam)": [
+    "refuted",
+    4
+   ],
+   "leaves >= 2*(mu - diam)": [
+    "refuted",
+    4
+   ],
+   "leaves >= 2*(n/diam) - 1": [
+    "holds",
+    4
+   ],
+   "leaves >= Delta": [
+    "holds",
+    4
+   ],
+   "leaves >= alpha - diam + 1": [
+    "refuted",
+    4
+   ],
+   "leaves >= alpha - gamma - 1": [
+    "holds",
+    4
+   ],
+   "leaves >= alpha - mu + 1": [
+    "holds",
+    4
+   ],
+   "mu <= n - alpha": [
+    "holds",
+    4
+   ],
+   "mu >= n - alpha": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(Delta*mu)": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(alpha*mu)": [
+    "holds",
+    4
+   ],
+   "wiener >= 2*(diam)": [
+    "holds",
+    4
+   ],
+   "wiener >= Delta*alpha": [
+    "holds",
+    4
+   ],
+   "wiener >= alpha*diam": [
+    "holds",
+    4
+   ],
+   "wiener >= alpha*leaves": [
+    "holds",
+    4
+   ],
+   "wiener >= mu + n": [
+    "holds",
+    4
+   ],
+   "wiener >= mu*n + 1": [
+    "holds",
+    4
+   ],
+   "wiener >= n + 1": [
+    "holds",
+    4
+   ]
+  },
+  "withdrawn": 0
+ }
+}

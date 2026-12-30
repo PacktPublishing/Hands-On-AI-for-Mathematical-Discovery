@@ -29,10 +29,10 @@ print("cards: " + ", ".join(f"{n} {k}" for k, n in sorted(
     Counter(c["kind"] for c in o.cards).items())))
 labels = json.loads((HERE / "bench" / "labels.json").read_text())
 s = score(o, labels["labels"], labels["checked_to"])
-print(f"oracle: {len(s['contradicted'])} records contradicted; "
-      f"{s['refuted_of_those']} of {s['fail_in_reach']} claims that"
-      f" fail with n <= {min(o.pol.search[1], labels['checked_to'])}"
-      " refuted")
+reach = min(o.pol.search[1], labels["checked_to"])
+print(f"oracle: {len(s['contradicted'])} records contradicted, "
+      f"{s['refuted_of_those']} of {s['fail_in_reach']} claims\n"
+      f"        that fail with n <= {reach} refuted")
 for cid, n in s["missed"]:
     print(f"  missed {cid}: {o.claims[cid]['text']}"
           f" (first fails at n = {n})")

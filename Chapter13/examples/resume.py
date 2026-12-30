@@ -30,5 +30,5 @@ last = [json.loads(s)["hash"] for s in
         (root / "ledger.jsonl").read_text().splitlines()][-1]
 want = [json.loads(s)["hash"] for s in
         (ref / "ledger.jsonl").read_text().splitlines()][-1]
-print(f"resumed: last hash {last[:16]}, reference {want[:16]}: "
-      + ("equal" if last == want else "DIFFERENT"))
+print(f"resumed: last hash {last[:16]}\nreference:    hash "
+      f"{want[:16]}, " + ("equal" if last == want else "DIFFERENT"))
